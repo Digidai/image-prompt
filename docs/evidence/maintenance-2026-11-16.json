@@ -1,0 +1,1140 @@
+{
+  "at": "2026-11-16T04:26:25.208709+00:00",
+  "status": "published_verified",
+  "baseline": {
+    "checkout": "ddbf6f4162c99210a256362d24851b8594aec225",
+    "clean": true,
+    "live": {
+      "project": "image-prompt",
+      "commit": "b326c121106238be35c00e21d44501310598108b",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-11-09",
+      "contentUpdatedAt": "2026-11-09",
+      "catalogSnapshotDate": "2026-11-09",
+      "cases": 18622,
+      "originalCases": 474,
+      "opennanaCases": 18148,
+      "contentRelease": "4d46cd6d6d588e2b",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "rollback": {
+      "at": "2026-11-16T02:58:52.846Z",
+      "deploymentId": "2a6ccca8-abd2-48e5-be8a-80bab95df8be",
+      "versions": [
+        {
+          "version_id": "8d26aa41-9e74-4ef8-b5a9-6bd9bc86d64d",
+          "percentage": 100
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "at": "2026-11-09T02:23:16.834Z",
+        "releaseId": "4d46cd6d6d588e2b",
+        "caseCount": 18622,
+        "objectCount": 49,
+        "remoteCount": 18622,
+        "indexedCount": 18622
+      }
+    }
+  },
+  "sourceAcquisition": {
+    "complete": {
+      "at": "2026-11-16T03:44:18.770Z",
+      "reportedTotal": 24908,
+      "manifestCount": 24908,
+      "publicDetailCount": 19253,
+      "paidExcludedCount": 5655,
+      "cached": 19241,
+      "failed": [],
+      "authorization": "Project maintainer confirmed full redistribution authorization on 2026-10-20. This does not bypass source access controls."
+    },
+    "firstAttempt": {
+      "at": "2026-11-16T03:44:04.108Z",
+      "reportedTotal": 24908,
+      "manifestCount": 24908,
+      "publicDetailCount": 19241,
+      "paidExcludedCount": 5655,
+      "cached": 0,
+      "failed": [
+        {
+          "id": 2141,
+          "slug": "gold-tooth-horse-red-packet",
+          "error": "fetch failed"
+        },
+        {
+          "id": 2144,
+          "slug": "pixar-crossover-fantasy",
+          "error": "fetch failed"
+        },
+        {
+          "id": 2145,
+          "slug": "magazine-style-manti-dumpling",
+          "error": "fetch failed"
+        },
+        {
+          "id": 2143,
+          "slug": "soft-wool-boat-moon",
+          "error": "fetch failed"
+        },
+        {
+          "id": 2139,
+          "slug": "backlight-red-dress-japanese",
+          "error": "fetch failed"
+        },
+        {
+          "id": 2140,
+          "slug": "mint-fitness-beauty",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1825,
+          "slug": "prompt-1055",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1826,
+          "slug": "prompt-1056",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1828,
+          "slug": "prompt-1058",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1827,
+          "slug": "prompt-1057",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1833,
+          "slug": "prompt-1063",
+          "error": "fetch failed"
+        },
+        {
+          "id": 1829,
+          "slug": "prompt-1059",
+          "error": "fetch failed"
+        }
+      ],
+      "authorization": "Project maintainer confirmed full redistribution authorization on 2026-10-20. This does not bypass source access controls."
+    },
+    "resume": "Used the same reconciled manifest and freshly completed checkpoints. All 12 transient fetch failures recovered."
+  },
+  "catalog": {
+    "releaseId": "9f04b1d4fef72089",
+    "previousReleaseId": "4d46cd6d6d588e2b",
+    "total": 18990,
+    "original": 474,
+    "openNana": 18516,
+    "added": 368,
+    "removedPublishedIds": [],
+    "coreChanges": [],
+    "otherContentChanges": [],
+    "manifest": {
+      "snapshotDate": "2026-11-16",
+      "acquisitionCompletedAt": "2026-11-16T03:44:18.770Z",
+      "releaseId": "9f04b1d4fef72089",
+      "source": "https://opennana.com/awesome-prompt-gallery",
+      "fetchedAt": "2026-11-16T02:55:27.651Z",
+      "reportedTotal": 24908,
+      "manifestCount": 24908,
+      "freeCount": 19253,
+      "paidExcluded": 5655,
+      "downloadedFree": 19253,
+      "imported": 18516,
+      "duplicates": 700,
+      "excluded": 37,
+      "missing": 0,
+      "mediaCounts": {
+        "image": 17924,
+        "video": 592
+      },
+      "sourceDomains": [
+        "x.com",
+        "mp.weixin.qq.com"
+      ],
+      "repairedSourceUrls": 1,
+      "exclusionReasons": {
+        "profile_only_no_original_post": 1,
+        "no_public_original_source": 36
+      },
+      "policy": "Only free, unlocked full prompts with attributed public original URLs. Paid and non-public sources excluded by maintainer instruction. Redistribution authorization confirmed by maintainer 2026-10-20; original creator rights retained. Source URLs are references, not independently verified authorship or current availability."
+    },
+    "audit": {
+      "allPublishedDetailsMatched": 18516,
+      "changedExistingFields": {
+        "sourceGalleryViews": 17829,
+        "sourceUpdatedAt": 17829,
+        "sourceGalleryLikes": 1897,
+        "isRecent": 324,
+        "additionalSources": 4
+      },
+      "newMedia": {
+        "image": 368
+      },
+      "newCitationHosts": {
+        "x.com": 368
+      },
+      "citationChanges": [
+        {
+          "id": "opennana-19857",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-14935",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-10386",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-10292",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        }
+      ]
+    }
+  },
+  "storage": {
+    "verifiedR2Objects": 50,
+    "allSizesAndChecksumsMatch": true,
+    "uploadRecovery": "Initial TLS connection timeout. Reused verified objects, streamed remaining objects over persistent HTTPS, uploaded the final text export with Wrangler and re-verified all 50 objects.",
+    "d1": {
+      "at": "2026-11-16T04:05:31.315Z",
+      "releaseId": "9f04b1d4fef72089",
+      "counts": {
+        "total": 18990,
+        "indexed": 18990
+      },
+      "oldDatasetCounts": {
+        "total": 18622,
+        "indexed": 18622
+      },
+      "fullExistingSearchTextComparison": {
+        "compared": 18622,
+        "changed": 0
+      },
+      "baselineModified": false,
+      "import": "catalog-recovery.sql; regenerated full catalog rows, exact-input-equivalent server-side FTS copy plus 368 new FTS records"
+    },
+    "previousAndNewReadiness": [
+      {
+        "status": "ready",
+        "at": "2026-11-16T04:05:31.322Z",
+        "releaseId": "9f04b1d4fef72089",
+        "caseCount": 18990,
+        "objectCount": 50,
+        "remoteCount": 18990,
+        "indexedCount": 18990
+      },
+      {
+        "status": "ready",
+        "at": "2026-11-09T02:23:16.834Z",
+        "releaseId": "4d46cd6d6d588e2b",
+        "caseCount": 18622,
+        "objectCount": 49,
+        "remoteCount": 18622,
+        "indexedCount": 18622
+      }
+    ]
+  },
+  "publication": {
+    "at": "2026-11-16T04:23:11.974Z",
+    "nativeBuild": {
+      "name": "Workers Builds: image-prompt",
+      "head_sha": "85207ce31e84c4f848fda623f9b933120f5869ab",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/c7f90cf1-4604-439a-b0ef-207f6d083315",
+      "started_at": "2026-11-16T04:22:18Z",
+      "completed_at": "2026-11-16T04:22:18Z",
+      "app": "cloudflare-workers-and-pages"
+    },
+    "deployment": {
+      "id": "8e3427ad-dda9-459b-9466-ff2a387f3840",
+      "createdAt": "2026-11-16T04:22:04.282491Z",
+      "versions": [
+        {
+          "version_id": "b292cc29-68ff-4afe-ab23-90e5288225bc",
+          "percentage": 100
+        }
+      ]
+    },
+    "buildInfo": {
+      "project": "image-prompt",
+      "commit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-11-16",
+      "contentUpdatedAt": "2026-11-16",
+      "catalogSnapshotDate": "2026-11-16",
+      "cases": 18990,
+      "originalCases": 474,
+      "opennanaCases": 18516,
+      "contentRelease": "9f04b1d4fef72089",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "readiness": [
+      {
+        "status": "ready",
+        "at": "2026-11-16T04:05:31.322Z",
+        "releaseId": "9f04b1d4fef72089",
+        "caseCount": 18990,
+        "objectCount": 50,
+        "remoteCount": 18990,
+        "indexedCount": 18990
+      },
+      {
+        "status": "ready",
+        "at": "2026-11-09T02:23:16.834Z",
+        "releaseId": "4d46cd6d6d588e2b",
+        "caseCount": 18622,
+        "objectCount": 49,
+        "remoteCount": 18622,
+        "indexedCount": 18622
+      }
+    ],
+    "githubActionsEnabled": false,
+    "gitTransportRecovery": {
+      "method": "GitHub Git Data API with existing CLI authorization. Non-forced fast-forward after verifying every blob and the exact local tree.",
+      "localCommit": "1ce45b6854df4514853ddacc6acaec4f97a5b5f0",
+      "remoteCommit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+      "parent": "ddbf6f4162c99210a256362d24851b8594aec225",
+      "tree": "0a9e6bf8b76bba87ed85f1976c8fbb20184dc28f",
+      "verifiedBlobs": 50
+    },
+    "recompressedShard": "part-030.json.gz. Its decoded bytes and manifest SHA-256 remained identical. CI passed after recompression."
+  },
+  "verification": {
+    "unitAndApi": 32,
+    "localHosting": 20,
+    "standardLive": 52,
+    "targetedBilingual": 33,
+    "crawlBefore": {
+      "at": "2026-11-16T02:51:51.949Z",
+      "status": "healthy",
+      "origin": "https://prompt.genedai.me",
+      "buildInfo": {
+        "project": "image-prompt",
+        "commit": "b326c121106238be35c00e21d44501310598108b",
+        "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+        "snapshotDate": "2026-11-09",
+        "contentUpdatedAt": "2026-11-09",
+        "catalogSnapshotDate": "2026-11-09",
+        "cases": 18622,
+        "originalCases": 474,
+        "opennanaCases": 18148,
+        "contentRelease": "4d46cd6d6d588e2b",
+        "categories": 23,
+        "canonicalOrigin": "https://prompt.genedai.me",
+        "interfaceLanguages": [
+          "zh-CN",
+          "en"
+        ],
+        "searchSubmissions": {
+          "policy": "listing-landings-v1",
+          "urlCount": 52
+        }
+      },
+      "probes": [
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 5955,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 11569,
+          "bytes": 52641,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 713,
+          "bytes": 37822,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/en/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 463,
+          "bytes": 33523,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/categories/product/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 369,
+          "bytes": 51472,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+          "status": 200,
+          "ms": 738,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/robots.txt",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 333,
+          "bytes": 71,
+          "contentType": "text/plain",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/sitemap.xml",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 451,
+          "bytes": 15307,
+          "contentType": "application/xml",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/api/v1/releases/4d46cd6d6d588e2b",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 624,
+          "bytes": 157,
+          "contentType": "application/json; charset=utf-8",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 289,
+          "bytes": 5569,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 434,
+          "bytes": 5272,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/build-info.json",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 240,
+          "bytes": 597,
+          "contentType": "application/json",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        }
+      ],
+      "failures": [],
+      "warnings": [
+        {
+          "path": "/",
+          "message": "Synthetic response exceeded 2500 ms; compare repeated samples, not field Core Web Vitals.",
+          "ms": 5955
+        },
+        {
+          "path": "/en/",
+          "message": "Synthetic response exceeded 2500 ms; compare repeated samples, not field Core Web Vitals.",
+          "ms": 11569
+        }
+      ],
+      "submissionsPerformed": 0,
+      "limitations": [
+        "Synthetic User-Agent tests do not establish genuine Bingbot access or actual indexation.",
+        "Response timings are local synthetic observations, not field Core Web Vitals or traffic metrics.",
+        "Applicable robots agent groups require review if root-blocking rules are detected."
+      ]
+    },
+    "crawlRepeat": {
+      "at": "2026-11-16T02:55:34.903Z",
+      "status": "healthy",
+      "origin": "https://prompt.genedai.me",
+      "buildInfo": {
+        "project": "image-prompt",
+        "commit": "b326c121106238be35c00e21d44501310598108b",
+        "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+        "snapshotDate": "2026-11-09",
+        "contentUpdatedAt": "2026-11-09",
+        "catalogSnapshotDate": "2026-11-09",
+        "cases": 18622,
+        "originalCases": 474,
+        "opennanaCases": 18148,
+        "contentRelease": "4d46cd6d6d588e2b",
+        "categories": 23,
+        "canonicalOrigin": "https://prompt.genedai.me",
+        "interfaceLanguages": [
+          "zh-CN",
+          "en"
+        ],
+        "searchSubmissions": {
+          "policy": "listing-landings-v1",
+          "urlCount": 52
+        }
+      },
+      "probes": [
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 2108,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 755,
+          "bytes": 52641,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 970,
+          "bytes": 37822,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/en/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 572,
+          "bytes": 33523,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/categories/product/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 762,
+          "bytes": 51472,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+          "status": 200,
+          "ms": 367,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/robots.txt",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 317,
+          "bytes": 71,
+          "contentType": "text/plain",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/sitemap.xml",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 465,
+          "bytes": 15307,
+          "contentType": "application/xml",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/api/v1/releases/4d46cd6d6d588e2b",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 768,
+          "bytes": 157,
+          "contentType": "application/json; charset=utf-8",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 332,
+          "bytes": 5569,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 297,
+          "bytes": 5272,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/build-info.json",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 336,
+          "bytes": 597,
+          "contentType": "application/json",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        }
+      ],
+      "failures": [],
+      "warnings": [],
+      "submissionsPerformed": 0,
+      "limitations": [
+        "Synthetic User-Agent tests do not establish genuine Bingbot access or actual indexation.",
+        "Response timings are local synthetic observations, not field Core Web Vitals or traffic metrics.",
+        "Applicable robots agent groups require review if root-blocking rules are detected."
+      ]
+    },
+    "crawlAfter": {
+      "at": "2026-11-16T04:23:02.776Z",
+      "status": "healthy",
+      "origin": "https://prompt.genedai.me",
+      "buildInfo": {
+        "project": "image-prompt",
+        "commit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+        "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+        "snapshotDate": "2026-11-16",
+        "contentUpdatedAt": "2026-11-16",
+        "catalogSnapshotDate": "2026-11-16",
+        "cases": 18990,
+        "originalCases": 474,
+        "opennanaCases": 18516,
+        "contentRelease": "9f04b1d4fef72089",
+        "categories": 23,
+        "canonicalOrigin": "https://prompt.genedai.me",
+        "interfaceLanguages": [
+          "zh-CN",
+          "en"
+        ],
+        "searchSubmissions": {
+          "policy": "listing-landings-v1",
+          "urlCount": 52
+        }
+      },
+      "probes": [
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 2070,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 2190,
+          "bytes": 52641,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1240,
+          "bytes": 37822,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/en/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1526,
+          "bytes": 33523,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/categories/product/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 772,
+          "bytes": 51472,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+          "status": 200,
+          "ms": 1433,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/robots.txt",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 2186,
+          "bytes": 71,
+          "contentType": "text/plain",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/sitemap.xml",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1102,
+          "bytes": 15307,
+          "contentType": "application/xml",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/api/v1/releases/9f04b1d4fef72089",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1517,
+          "bytes": 157,
+          "contentType": "application/json; charset=utf-8",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 1223,
+          "bytes": 5569,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 1089,
+          "bytes": 5272,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/build-info.json",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 4042,
+          "bytes": 597,
+          "contentType": "application/json",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        }
+      ],
+      "failures": [],
+      "warnings": [],
+      "submissionsPerformed": 0,
+      "limitations": [
+        "Synthetic User-Agent tests do not establish genuine Bingbot access or actual indexation.",
+        "Response timings are local synthetic observations, not field Core Web Vitals or traffic metrics.",
+        "Applicable robots agent groups require review if root-blocking rules are detected."
+      ]
+    },
+    "completeExports": {
+      "at": "2026-11-16T04:25:53.210Z",
+      "status": "passed",
+      "sourceCommit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+      "releaseId": "9f04b1d4fef72089",
+      "checks": [
+        {
+          "path": "/data/catalog.json",
+          "status": 200,
+          "logicalBytes": 176018572,
+          "sha256": "594a1fed26500766d9340fdfd47a7b8938752ffe33398b95a58ce13a4bc1f7cb",
+          "fullDecodedContentMatches": true,
+          "storedCompressedBytes": 35689622,
+          "headStatus": 200,
+          "contentEncoding": "gzip",
+          "ms": 15840
+        },
+        {
+          "path": "/llms-full.txt",
+          "status": 200,
+          "logicalBytes": 83670781,
+          "sha256": "f31d5e473fd65aae3132fec9ae2d76515da1af596beb6523bfa64ace5a92c63b",
+          "fullDecodedContentMatches": true,
+          "storedCompressedBytes": 30107298,
+          "headStatus": 200,
+          "contentEncoding": "gzip",
+          "ms": 23814
+        }
+      ],
+      "scope": "Entire decoded public export streams and HEAD; bounded-memory publication check, not human traffic or generation-quality evidence."
+    },
+    "npmAuditVulnerabilities": 0
+  },
+  "search": {
+    "observations": [
+      {
+        "at": "2026-11-16T02:54:37.725964Z",
+        "provider": "Google Search Console",
+        "property": "sc-domain:genedai.me",
+        "kind": "url_inspection",
+        "url": "https://prompt.genedai.me/",
+        "status": "indexed",
+        "homepageIndexed": true,
+        "lastCrawlDisplayed": "Oct 31, 2026, 12:42:18 PM",
+        "lastCrawlTimezone": "Not specified in captured UI",
+        "crawledAs": "Googlebot smartphone",
+        "crawlAllowed": true,
+        "pageFetch": "Successful",
+        "indexingAllowed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/",
+        "googleSelectedCanonical": "Inspected URL",
+        "siteIndexedPageCount": null,
+        "siteCountLimitation": "Current exact-host total remains unknown. A separately captured sitemap-filtered report last updated October 23 shows 2 indexed / 50 discovered-not-indexed pages; this delayed submitted-URL snapshot is not a current site-wide count.",
+        "evidence": "Authenticated exact-homepage inspection shows URL is on Google. Googlebot smartphone fetched the page successfully on October 31 at 12:42:18 PM in an unspecified time zone. The canonical selected by Google is the inspected URL.",
+        "screenshotLocal": "output/maintenance/2026-11-16/google-inspection.png",
+        "textEvidenceLocal": "output/maintenance/2026-11-16/google-inspection.txt",
+        "submissionAction": "none; successful October 22 requested receipt preserved",
+        "notEvidenceOf": "Indexation of newly added cases, site-wide indexed count, ranking, traffic growth or AI citation",
+        "sourceCommit": "b326c121106238be35c00e21d44501310598108b",
+        "sitemapDiscovery": "Canonical sitemap detected",
+        "referringSitemaps": [
+          "https://prompt.genedai.me/sitemap.xml"
+        ],
+        "screenshotSha256": "853e69c0e4fa3cdd6bac414c2dcf8c8d28c183dd15391e4813576ad103985c54"
+      },
+      {
+        "at": "2026-11-16T02:57:22.000848Z",
+        "provider": "Bing Webmaster Tools",
+        "kind": "login_session_check",
+        "site": "https://prompt.genedai.me/",
+        "url": "https://prompt.genedai.me/",
+        "status": "unknown_authentication_required",
+        "homepageIndexed": null,
+        "lastCrawl": null,
+        "siteIndexedPageCount": null,
+        "evidence": "The exact-site Bing Webmaster Tools URL redirects to its about page with Sign In. No current indexation or performance report was accessible.",
+        "lastKnownObservation": {
+          "at": "2026-10-30T01:56:52.578Z",
+          "status": "discovered_not_crawled",
+          "homepageIndexed": false,
+          "discoveredOn": "2026-10-20",
+          "receipt": "docs/evidence/maintenance-2026-10-30.json"
+        },
+        "screenshotLocal": "output/maintenance/2026-11-16/bing-access.png",
+        "textEvidenceLocal": "output/maintenance/2026-11-16/bing-access.txt",
+        "previousLoginBlockerReceipt": "docs/evidence/maintenance-2026-10-31.json",
+        "userActionAlreadyNotifiedOn": "2026-10-31",
+        "submissionAction": "none",
+        "notEvidenceOf": "Current Bing indexation, removal from the index, zero indexed pages, loss of the original owner permission, ranking or traffic",
+        "sourceCommit": "b326c121106238be35c00e21d44501310598108b",
+        "screenshotSha256": "256da31257735f82157dbe66c60ecd03d8ada98eb173b39a76eca1c096dd50ee"
+      },
+      {
+        "at": "2026-11-16T02:58:20.635380Z",
+        "url": "https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Agenedai.me&page=~%5Ehttps%3A%2F%2Fprompt%5C.genedai%5C.me%2F&num_of_days=7",
+        "property": "sc-domain:genedai.me",
+        "searchType": "Web",
+        "pageRegex": "^https://prompt\\.genedai\\.me/",
+        "dateFromDisplayed": null,
+        "dateToDisplayed": null,
+        "clicks": null,
+        "impressions": null,
+        "queryRows": null,
+        "lastUpdateDisplayed": null,
+        "limitations": "The exact-host performance URL opened a blank report, including after a reload. Fresh clicks, impressions, positions and query rows could not be verified.",
+        "provider": "Google Search Console",
+        "kind": "exact_host_search_performance_read_only",
+        "status": "unknown_report_unavailable",
+        "screenshotLocal": "output/maintenance/2026-11-16/google-performance-unavailable.png",
+        "textEvidenceLocal": "output/maintenance/2026-11-16/google-performance-unavailable.txt",
+        "submissionAction": "none",
+        "notEvidenceOf": "Current whole-site index count, ranking with zero impressions, causal release effect or human traffic growth",
+        "screenshotSha256": "467f20c7d0c7bea8921cd962ab40ae4160cfe47dc09d066371afb17c60a5f380"
+      }
+    ],
+    "currentExactHostIndexCounts": {
+      "google": null,
+      "bing": null
+    },
+    "submissionsPerformed": 0,
+    "promotionPolicy": "listing-landings-v1",
+    "approvedSitemapUrls": 52
+  },
+  "growth": {
+    "cloudflareComparison": {
+      "at": "2026-11-16T02:55:40.362Z",
+      "timezone": "Asia/Shanghai",
+      "worker": "image-prompt",
+      "rumHostname": "prompt.genedai.me",
+      "weeks": {
+        "prior": {
+          "since": "2026-11-01T16:00:00.000Z",
+          "until": "2026-11-08T16:00:00.000Z"
+        },
+        "recent": {
+          "since": "2026-11-08T16:00:00.000Z",
+          "until": "2026-11-15T16:00:00.000Z"
+        }
+      },
+      "http": 200,
+      "metrics": {
+        "priorRequests": [
+          {
+            "sum": {
+              "errors": 0,
+              "requests": 7036
+            }
+          }
+        ],
+        "priorRum": [
+          {
+            "count": 70,
+            "sum": {
+              "visits": 30
+            }
+          }
+        ],
+        "recentRequests": [
+          {
+            "sum": {
+              "errors": 0,
+              "requests": 22647
+            }
+          }
+        ],
+        "recentRum": [
+          {
+            "count": 195,
+            "sum": {
+              "visits": 56
+            }
+          }
+        ]
+      },
+      "errors": []
+    },
+    "daily": {
+      "output": "output/metrics/cloudflare-2026-11-15-2026-11-16T02-51-51.849Z.json",
+      "at": "2026-11-16T02:51:51.849Z",
+      "window": {
+        "since": "2026-11-14T16:00:00.000Z",
+        "until": "2026-11-15T16:00:00.000Z",
+        "timezone": "Asia/Shanghai",
+        "description": "Previous complete Beijing calendar day"
+      },
+      "workerName": "image-prompt",
+      "rumHostname": "prompt.genedai.me",
+      "workerInvocations": {
+        "errors": 0,
+        "requests": 1977
+      },
+      "rum": {
+        "state": "recorded_beacons",
+        "groups": [
+          {
+            "count": 21,
+            "sum": {
+              "visits": 4
+            }
+          }
+        ]
+      },
+      "errors": [],
+      "limitations": [
+        "Worker requests include bots, probes, APIs, assets and alternate hosts. They are not PV, UV or organic visitors.",
+        "Empty RUM data does not establish zero visitors.",
+        "Bing/Google actual indexation and search performance require separate provider evidence."
+      ]
+    },
+    "scope": "Requests and errors are Worker-wide. RUM count and summed visits use requestHost exactly prompt.genedai.me. Adaptive RUM estimates can change between identical historical queries. Unique human visitors, page views, organic growth and release impact are unmeasured.",
+    "googleWebPerformance": null,
+    "bingPerformance": null,
+    "decision": "Publish the verified eligible content additions. Provider search reports did not expose a current scope-specific query signal for a separate landing change."
+  },
+  "operations": {
+    "githubActionsEnabled": false,
+    "nextWeeklyRun": "2026-11-23T10:00:00+08:00",
+    "rollbackReady": true
+  },
+  "localEvidenceSha256": {
+    "output/maintenance/2026-11-16/source-sync-first-attempt.json": "dbd215d44369ca86bf11814776495b14d3a3cb987544d207043ec4c86cb06d32",
+    "output/maintenance/2026-11-16/seed-r2-first-attempt.log": "510602b58607837214fa1dd6c97aa8a8cf2b8c169ebacf1babb17e55c1b3f94b",
+    "output/maintenance/2026-11-16/seed-r2-curl-resume.log": "8de6907dfa8a23424bf93668704caaa0beb031db5d409c79dfd02fb95d3b4ed4",
+    "output/maintenance/2026-11-16/seed-r2-https-attempt.log": "ca2c28a21b4a809b5b6d9b47b63e14525e6a927a234385c778757628793f3828",
+    "output/maintenance/2026-11-16/seed-r2-final-export-cli.log": "a74766bc62f9321a2c4edf73e639fe79ffa5026b3db6b3d95288e5d0eb42bb43",
+    "output/maintenance/2026-11-16/seed-r2.log": "e6747551492304e3362b66ababb80832bae17188847585680ea1dcbac1877fd6",
+    "output/maintenance/2026-11-16/d1-seed.log": "998d4b520b3559754cbc8d7213ec01bc58bb2736ebdc87a808d275bf8b70769d",
+    "output/maintenance/2026-11-16/source-sync-summary.json": "258a22b71ed2d9e64d46746caa24e9551d06b47309a3d2b22c416edca07b4e7e",
+    "output/maintenance/2026-11-16/catalog-comparison.json": "375b9e1e0044044019bf815ddf1c149bd1f28da97b53e017122c3b45545d0da0",
+    "output/maintenance/2026-11-16/candidate-audit.json": "5e6574c1f07af1aabf5d982a060aa5ee6f419f8feb0317e1442ad09f1ab6ad0a",
+    "output/maintenance/2026-11-16/r2-content-verification.json": "caddacdb81009ea2a28d28a972e0d22f4a7a8a217ea67a23ddb533cbbf1554e8",
+    "output/maintenance/2026-11-16/d1-recovery-local-check.json": "0b99644e50e69702b0e183b4b1fdb0600cda40bdf36eaee9591aef34e2783627",
+    "output/maintenance/2026-11-16/d1-recovery-verification.json": "c3d065406cdfe8ae37fd512a51ef213eb306424005accce02875ec9a28515859",
+    "output/maintenance/2026-11-16/seed-catalog-receipt.json": "77767c87de75714bdbc5860ea7a723c99ce812dd06a9c76eb7d06c6a3dd8b776",
+    "output/maintenance/2026-11-16/ci-build.log": "3e99bda92d1b76829bf1d6439ab213514603cac61822b3aacfd45ea97178d58e",
+    "output/maintenance/2026-11-16/git-publish-recovery.json": "76cc15c97d7c495d77c7c4aa1004b44ff71531e3e72ebbbea04779baf9d19d0d",
+    "output/maintenance/2026-11-16/publication-proof.json": "e12b665336c6499c5df7d32bf8bc8cd41c39387ea198eab6df464e3c7d3513c1",
+    "output/maintenance/2026-11-16/verify-live.log": "a01f0fdbd1fbe314961514f05b84630cd5c2d343f9918f82b3513f13e28e94c9",
+    "output/maintenance/2026-11-16/targeted-live.json": "45b78be408d86ba6e32cd1bcec7e1336e83bbaa1f9293b1825c378ea6d614fe5",
+    "output/maintenance/2026-11-16/complete-exports-live.json": "14d9e70e81d012eb3a08dbdec6887b1a16005662019379b37c004552db05d914",
+    "output/maintenance/2026-11-16/health-before.json": "9eb1dfc631ef2a959d7ced3bdb12dd426ec5519c3a5d1d1d08be1fbe627ab441",
+    "output/maintenance/2026-11-16/health-repeat.json": "ab4d6887a59fd1fbc8f7edc3dab56236401d15f26ddcfae421b21e38cdee3b29",
+    "output/maintenance/2026-11-16/health-after.json": "bc94ff7faed06a58693d69899c919c24fcf1e55ee81bb286e093e7b7e021f7ce",
+    "output/maintenance/2026-11-16/rollback-before.json": "ef6661f60d8ef3caeb5cc1fd7acd887c38927bff90739a3dfa07a7f3059d1c06",
+    "output/maintenance/2026-11-16/cloudflare-comparison.json": "8e002884ac5e3de368006ab440d75e5652db9bb99eb42ecf394c9a069bdf37d4",
+    "output/maintenance/2026-11-16/npm-audit.json": "2ba174dba3d8660de1a3e9a147662992d51b4bc841e9925a8bae9db587d58f6e"
+  }
+}

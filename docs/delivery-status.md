@@ -2,6 +2,18 @@
 
 Launch date: **2026-10-20, Asia/Shanghai**. Public site: **https://prompt.genedai.me/**. Public repository: **https://github.com/Digidai/image-prompt**.
 
+## Weekly catalog refresh — published and verified, 2026-11-16
+
+Added **368 free prompts with public original-source citations**. The catalog now contains **18,990 cases**. The complete OpenNana manifest covered 24,908 entries. The run resolved all 19,253 free details and excluded 5,655 paid entries. A checkpointed retry recovered the 12 detail requests that initially failed. Reconciliation found 700 duplicates and 37 entries without eligible material. All published IDs, prompt texts and translations, authors, primary citations, licenses and order passed the before-and-after comparison.
+
+Cloudflare Workers Builds published source `85207ce31e84c4f848fda623f9b933120f5869ab` with dataset `9f04b1d4fef72089`. Worker version `b292cc29-68ff-4afe-ab23-90e5288225bc` serves all traffic. All 50 R2 objects passed size and checksum verification. D1 contains 18,990 catalog rows and 18,990 full-text rows, including exact matches for all 18,622 previous search texts. The previous dataset passed readiness for rollback. After Git HTTPS push failed, GitHub’s Git Data API accepted the same verified file tree. One shard was recompressed for transport and its decoded SHA-256 remained identical. [Native Cloudflare build](https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/c7f90cf1-4604-439a-b0ef-207f6d083315)
+
+Passed 32 unit and API tests, 20 local Workers checks, 52 standard live checks and 33 targeted bilingual checks. Both complete live exports matched decoded byte counts and SHA-256 checksums. Two initial homepage latency warnings cleared on the repeat crawl audit. The post-publication audit passed all 12 probes with 0 timing warnings. GitHub Actions is disabled. The sitemap contains 52 bilingual list entrances.
+
+Google confirmed the canonical homepage is indexed. It displays the last crawl as October 31 at 12:42:18 PM without a time zone. The host-filtered performance report was blank and the current host-wide index count is unknown. Bing redirected the exact-site report to sign-in, so current Bing indexing and performance are unknown. All provider checks were read-only.
+
+For the Beijing weeks of November 2–8 and November 9–15, matched Cloudflare queries recorded 7,036 and 22,647 Worker requests, with 0 and 0 errors. Exact-host RUM counts were 70 and 195, and summed visits were 30 and 56. The RUM estimate for the earlier week was re-read alongside the new week. Human PV/UV and organic growth are unknown. The next run is November 23 at 10:00 Beijing time. [Maintenance evidence](evidence/maintenance-2026-11-16.json)
+
 ## Weekly catalog refresh — published and verified, 2026-11-09
 
 Added **178 free image prompts with public original-post citations**. The catalog now contains **18,622 cases**, including 474 original cases and 18,148 from OpenNana. The complete manifest covered 24,536 entries. Acquisition resolved all 18,881 free details, using 18,701 still-valid cached details and 180 new fetches. Preparation excluded 5,655 paid entries, reconciled 696 duplicates and excluded 37 records without eligible original references. All published IDs, original texts and translations, authors, primary sources, licenses and curated order are preserved. Two existing cases gained a citation and five citation arrays only reordered.
