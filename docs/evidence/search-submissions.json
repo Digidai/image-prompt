@@ -1158,5 +1158,48 @@
     "submissionAction": "none",
     "notEvidenceOf": "Current whole-site index count, ranking with zero impressions, causal release effect or human traffic growth",
     "screenshotSha256": "467f20c7d0c7bea8921cd962ab40ae4160cfe47dc09d066371afb17c60a5f380"
+  },
+  {
+    "at": "2026-11-23T02:28:34.040190+00:00",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "provider_access_check",
+    "url": "https://prompt.genedai.me/",
+    "status": "unknown_browser_access_timeout",
+    "homepageIndexed": null,
+    "siteIndexedPageCount": null,
+    "currentHostSearchPerformance": null,
+    "sourceCommit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+    "evidence": "Browser tab creation timed out and both native Chrome access attempts timed out. No authenticated provider report was readable.",
+    "lastKnownObservation": {
+      "observedOn": "2026-11-16",
+      "homepageIndexed": true,
+      "receipt": "docs/evidence/maintenance-2026-11-16.json"
+    },
+    "submissionAction": "none",
+    "evidenceLocal": "output/maintenance/2026-11-23/provider-access.json"
+  },
+  {
+    "at": "2026-11-23T02:28:34.040190+00:00",
+    "provider": "Bing Webmaster Tools",
+    "property": "https://prompt.genedai.me/",
+    "kind": "provider_access_check",
+    "url": "https://prompt.genedai.me/",
+    "status": "unknown_browser_access_timeout",
+    "homepageIndexed": null,
+    "siteIndexedPageCount": null,
+    "currentHostSearchPerformance": null,
+    "sourceCommit": "85207ce31e84c4f848fda623f9b933120f5869ab",
+    "evidence": "Browser tab creation timed out and both native Chrome access attempts timed out. No authenticated provider report was readable.",
+    "lastKnownObservation": {
+      "lastIndexInspectionOn": "2026-10-30",
+      "homepageIndexed": false,
+      "status": "discovered_not_crawled",
+      "lastAccessObservedOn": "2026-11-16",
+      "lastAccessStatus": "sign_in_required",
+      "receipt": "docs/evidence/maintenance-2026-11-16.json"
+    },
+    "submissionAction": "none",
+    "evidenceLocal": "output/maintenance/2026-11-23/provider-access.json"
   }
 ]
