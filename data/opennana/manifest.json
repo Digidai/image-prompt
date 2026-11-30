@@ -1,20 +1,20 @@
 {
-  "snapshotDate": "2026-11-30",
-  "acquisitionCompletedAt": "2026-11-30T03:25:20.813Z",
-  "releaseId": "9b17e69c1c08994c",
+  "snapshotDate": "2026-11-23",
+  "acquisitionCompletedAt": "2026-11-23T02:28:42.838Z",
+  "releaseId": "fbf087e45b90c8d7",
   "source": "https://opennana.com/awesome-prompt-gallery",
-  "fetchedAt": "2026-11-30T02:47:50.376Z",
-  "reportedTotal": 25533,
-  "manifestCount": 25533,
-  "freeCount": 19878,
+  "fetchedAt": "2026-11-23T02:28:10.446Z",
+  "reportedTotal": 25183,
+  "manifestCount": 25183,
+  "freeCount": 19528,
   "paidExcluded": 5655,
-  "downloadedFree": 19878,
-  "imported": 19139,
-  "duplicates": 702,
+  "downloadedFree": 19528,
+  "imported": 18790,
+  "duplicates": 701,
   "excluded": 37,
   "missing": 0,
   "mediaCounts": {
-    "image": 18547,
+    "image": 18198,
     "video": 592
   },
   "sourceDomains": [
@@ -30,291 +30,285 @@
   "shards": [
     {
       "file": "part-000.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-000.json",
+      "key": "catalog/fbf087e45b90c8d7/part-000.json",
       "count": 400,
-      "sha256": "1720b77e4e3c49d49e7f5b8681316bf2bb03b90fe627a7afe54a4f49ee32268c"
+      "sha256": "3d7506836972cdf536c2701c778afa328a4046ea7fdddd76592e8adc72effd38"
     },
     {
       "file": "part-001.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-001.json",
+      "key": "catalog/fbf087e45b90c8d7/part-001.json",
       "count": 400,
-      "sha256": "92305244008028c3086dffd9a4b07aabd9d9a90690c78bce0c00e47ff4ce8e77"
+      "sha256": "02f433261bc6093f35152f9e40d2d1f06909f249761d50de58a37498339ad592"
     },
     {
       "file": "part-002.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-002.json",
+      "key": "catalog/fbf087e45b90c8d7/part-002.json",
       "count": 400,
-      "sha256": "1315d1a3ad60d1b2897ae1b56a00fd0628372008ebb55a7f6e1035cc26b54c0c"
+      "sha256": "e020e515074d742aab407aadbfbcd0f663097031df863ea42916b75f3a961188"
     },
     {
       "file": "part-003.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-003.json",
+      "key": "catalog/fbf087e45b90c8d7/part-003.json",
       "count": 400,
-      "sha256": "65927760a97959600cdb5a700086524f2d0cbeac7f48a2625d8d57247da91808"
+      "sha256": "ce83d9f15e8183b4a132e1cc59367c9b7be28096494f502f771f23597ad53a1e"
     },
     {
       "file": "part-004.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-004.json",
+      "key": "catalog/fbf087e45b90c8d7/part-004.json",
       "count": 400,
-      "sha256": "6eaaeeb3241bfd401f1c5797613e0ba453cf6598902c482c572efdab2182de92"
+      "sha256": "84f02dabde5dbeb3dd3bde1e9d2de0d741577cfb3c694e3c4a74017eebc9f425"
     },
     {
       "file": "part-005.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-005.json",
+      "key": "catalog/fbf087e45b90c8d7/part-005.json",
       "count": 400,
-      "sha256": "8c371e0d6a42414aa52042ddd7d8ba4729703c22c6efeaa8ce17ab0d7b7dae55"
+      "sha256": "3a43329a700d46574a117745507b8f18240a124be3ac063ba58b616621354a42"
     },
     {
       "file": "part-006.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-006.json",
+      "key": "catalog/fbf087e45b90c8d7/part-006.json",
       "count": 400,
-      "sha256": "18817025c28df632a0c2c4df8f149bf811217ce715e35b042086caf4e18efb08"
+      "sha256": "f052d64dbcfe0e1b0c602925483876f3853fc78f09b5c3cae46162feb604bf3e"
     },
     {
       "file": "part-007.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-007.json",
+      "key": "catalog/fbf087e45b90c8d7/part-007.json",
       "count": 400,
-      "sha256": "c3ca9ae17c861e18bc9c22130afdc130f79d610ac119b54b754e3907ece3fb95"
+      "sha256": "8d80709f01b9c8a6e976d2129fba37a2a52a7cb060da5bffd210ee3f031246dd"
     },
     {
       "file": "part-008.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-008.json",
+      "key": "catalog/fbf087e45b90c8d7/part-008.json",
       "count": 400,
-      "sha256": "beee67cb71f6e0b9a6822613d21712adb718def8e11a43b469a3238973749bdd"
+      "sha256": "74297d0398c528ef3594268fa04d170cd4bfda8c8cee497cc701cdf81fc2eec4"
     },
     {
       "file": "part-009.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-009.json",
+      "key": "catalog/fbf087e45b90c8d7/part-009.json",
       "count": 400,
-      "sha256": "e5792f88bdd6100533964e330bf7e37607ae13fce4a2dc997cc9a0e89283e2c4"
+      "sha256": "bca45f3b08234a6cb98e98edea58e2d86a5ad30cf51af2051ee16642168a9a26"
     },
     {
       "file": "part-010.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-010.json",
+      "key": "catalog/fbf087e45b90c8d7/part-010.json",
       "count": 400,
-      "sha256": "238f25be7519a38bdcf790bcbfb8a12c0afc83967fddff7b1c93a92c8104ca07"
+      "sha256": "31547623402ac9b5c011dca88d4a2a542104305fee462ce50b86181a0bbcc6cb"
     },
     {
       "file": "part-011.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-011.json",
+      "key": "catalog/fbf087e45b90c8d7/part-011.json",
       "count": 400,
-      "sha256": "ccc9359605f41dee6c071bf654d562d3ef187be471fd32276f2d631b54ca42e0"
+      "sha256": "f9d750e1121fcb3d0bc0c51d98669b60dc3dbcc4909e66a29c7b66cb2f340e1e"
     },
     {
       "file": "part-012.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-012.json",
+      "key": "catalog/fbf087e45b90c8d7/part-012.json",
       "count": 400,
-      "sha256": "98d214a02ee1a27482b5daaea05d18b26420caa23926d29895b5713a66762a2e"
+      "sha256": "9edec3a22fc509a03c20c1abcd375598bd037b48bc500e4c2a9a334f6c88aa3f"
     },
     {
       "file": "part-013.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-013.json",
+      "key": "catalog/fbf087e45b90c8d7/part-013.json",
       "count": 400,
-      "sha256": "38693afec9a6881808786d272d80a28ada54f86c6435d08fcf3aa29c2d423f1f"
+      "sha256": "082027a29f32f78e37a16f1bea6d0efdd02390bc830eece2d7dab748cd961af2"
     },
     {
       "file": "part-014.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-014.json",
+      "key": "catalog/fbf087e45b90c8d7/part-014.json",
       "count": 400,
-      "sha256": "94338d989334045eb7a30397c0651f49d97597467ec0a14576d4aff91306204d"
+      "sha256": "1da27c7b23a26818aaf32c5563ffb1ff5c0bc80157fed73e99abe9215d6f7f51"
     },
     {
       "file": "part-015.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-015.json",
+      "key": "catalog/fbf087e45b90c8d7/part-015.json",
       "count": 400,
-      "sha256": "c99bca944e76b7251773d4c5880020d252486a5fa36e138961175a4e0972bb31"
+      "sha256": "f28b7fff95aea27c30511b2ed2f9ee42eb08e42c8873c47b275ffb0e7597a048"
     },
     {
       "file": "part-016.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-016.json",
+      "key": "catalog/fbf087e45b90c8d7/part-016.json",
       "count": 400,
-      "sha256": "2e3def50981b2dc738ad22b7d6e7a5afa0d6eefc8bb13f866a8faf0878301b70"
+      "sha256": "6841a6dd89219843d34eeffedd38c70a335f84faf3c1646b4759584e9a212691"
     },
     {
       "file": "part-017.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-017.json",
+      "key": "catalog/fbf087e45b90c8d7/part-017.json",
       "count": 400,
-      "sha256": "30016cc60d7f22470b47d842e46e12ed3f4e1ade18133cf7e7dc80d062816de0"
+      "sha256": "dc3a9535da9178c05228fe5700af09706b92e8088a1dbb7a9c45f0fb64460b55"
     },
     {
       "file": "part-018.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-018.json",
+      "key": "catalog/fbf087e45b90c8d7/part-018.json",
       "count": 400,
-      "sha256": "b4b9d572c17a3f8e1fc19cdd78a3296f6f947d8e5a67ea70e6a08a82f768c720"
+      "sha256": "8068778979f7f671d1064c9508120ac26d1d8c9127e186eace40a132e18b7652"
     },
     {
       "file": "part-019.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-019.json",
+      "key": "catalog/fbf087e45b90c8d7/part-019.json",
       "count": 400,
-      "sha256": "bdc443e58a914fec16f5bf54a8697761dadf432c613b1f3ccf4960f4762e5476"
+      "sha256": "1068cb9f8664274067c05c3755bdaae98b831bbb8be72733f3ea05baa591a4d8"
     },
     {
       "file": "part-020.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-020.json",
+      "key": "catalog/fbf087e45b90c8d7/part-020.json",
       "count": 400,
-      "sha256": "df618d1886d805323470226b765ac3afe2efccf333c5967629270dfb6795eb9b"
+      "sha256": "c1930975ec6aff4b88f5fbb666fc2316ba2f75ebf5def3db1cdf3e31d4a7a7f1"
     },
     {
       "file": "part-021.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-021.json",
+      "key": "catalog/fbf087e45b90c8d7/part-021.json",
       "count": 400,
-      "sha256": "10ea831ffd8d38dc911775e67a140675614ba586f2d78a8bdca62e3aed29bf49"
+      "sha256": "0e9a05fa0f3f3d7f1962250b1f77160f7878b270df8affa366fbb10611c44631"
     },
     {
       "file": "part-022.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-022.json",
+      "key": "catalog/fbf087e45b90c8d7/part-022.json",
       "count": 400,
-      "sha256": "2b4da9c99600e44a075f9c669c6160a7f6cfd4856634a643a4cb7fd788134e8c"
+      "sha256": "713dce9208c7340591eb1aea71730fa477259ec761f603cfc00da360a8e6d766"
     },
     {
       "file": "part-023.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-023.json",
+      "key": "catalog/fbf087e45b90c8d7/part-023.json",
       "count": 400,
-      "sha256": "1b623db79928c57be3f4cbb0e5f7f69d891df746d06a20f1aa73317e1c1ebad9"
+      "sha256": "65afc5c684f78e36065aa2007b945f3f08fb0bd5f6d083090f560e7ac0cc8158"
     },
     {
       "file": "part-024.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-024.json",
+      "key": "catalog/fbf087e45b90c8d7/part-024.json",
       "count": 400,
-      "sha256": "211c6ecfafaf2da8890f0f180e45d08d3b3490041dc8b507c6211f14e63534e9"
+      "sha256": "33ec3b9dd5042eadc6b9d1eec8aea3d0e2f53366cbd3d74ca90850665b0ca3ae"
     },
     {
       "file": "part-025.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-025.json",
+      "key": "catalog/fbf087e45b90c8d7/part-025.json",
       "count": 400,
-      "sha256": "52e90c497a09ca0c5128c625f4f405b96da4850228c3007e7bd1c1237a320185"
+      "sha256": "f523e648462fc26ee74aba38e4a085bdc75fce9b703cd9f86c60af5e39bbfc5e"
     },
     {
       "file": "part-026.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-026.json",
+      "key": "catalog/fbf087e45b90c8d7/part-026.json",
       "count": 400,
-      "sha256": "176bc223455594b94e0a04fbb8d3efe829118a2cdbf7ec7aa9494486e6ba0b00"
+      "sha256": "544aca511fbcd15909b918b81e581dd6100a93affed915fd0a5ccc49452097e1"
     },
     {
       "file": "part-027.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-027.json",
+      "key": "catalog/fbf087e45b90c8d7/part-027.json",
       "count": 400,
-      "sha256": "c79523fb9b02d8b15c0dd68c5e79576dafd69995fc232ed9955527b903c9cc44"
+      "sha256": "0e2fe5e5b560d503690193f5457d44ffe415ae9ee9cec2259379275d7853be97"
     },
     {
       "file": "part-028.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-028.json",
+      "key": "catalog/fbf087e45b90c8d7/part-028.json",
       "count": 400,
-      "sha256": "060010e9e4a4e8cdd7f38f1437682a158ee429373d44bdc9d581525940cdf8a7"
+      "sha256": "9c78d5fea9f3b4a7a3453f171d40e3a83a6e43144d3dfcb51a687918b995f396"
     },
     {
       "file": "part-029.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-029.json",
+      "key": "catalog/fbf087e45b90c8d7/part-029.json",
       "count": 400,
-      "sha256": "6fbd40e3bb1a8dfeb93e43d9723d78da8319dbfd189cbaa2f166006560473699"
+      "sha256": "101f0a9d8f497ce8eece70ef1763cbe48d30c846465faad57fcaf41ddf9b0d83"
     },
     {
       "file": "part-030.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-030.json",
+      "key": "catalog/fbf087e45b90c8d7/part-030.json",
       "count": 400,
-      "sha256": "b1d344e1b9de02b69c23e80823123349ea4f92e82381a69bfaf96faca8cadae2"
+      "sha256": "c96582679b1e3104e7ff2a578ac645cc662816865307a8272fe64bd27c3907c6"
     },
     {
       "file": "part-031.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-031.json",
+      "key": "catalog/fbf087e45b90c8d7/part-031.json",
       "count": 400,
-      "sha256": "14b23c12237462aaaf535bcc872ec0ad4b5d1cbbe2eec83565587629c0aa6444"
+      "sha256": "54963a008c6038e18dee96fcffe70cfdf73cc8a65bb808ce9063527a480ea8ab"
     },
     {
       "file": "part-032.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-032.json",
+      "key": "catalog/fbf087e45b90c8d7/part-032.json",
       "count": 400,
-      "sha256": "68ac0645a89281f5f6fa0e62fbe09ad3eb7961a43f9c9b26cc21ed8cb4739458"
+      "sha256": "7a3aac9ef14c75de7e27650c1c2e7d3fe3529ac7a074a529a34704f23a55e61f"
     },
     {
       "file": "part-033.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-033.json",
+      "key": "catalog/fbf087e45b90c8d7/part-033.json",
       "count": 400,
-      "sha256": "2ff1a3b5cf923765da9cfc5eb826cda455e8e50979f1ac70e868b6e750987722"
+      "sha256": "4d0ef4c3b3874a6b23c14a653e3cc0855f47e43038a01f3e91a758928a7f0b8b"
     },
     {
       "file": "part-034.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-034.json",
+      "key": "catalog/fbf087e45b90c8d7/part-034.json",
       "count": 400,
-      "sha256": "ae372a71d27a76a5e6c0d1faf707a965780053e3256b6aac93422dc73c07c9ff"
+      "sha256": "a6d95086ee9e46ad5bcf6e4681e6add4352ffecefb88f76fb1f96f43af425801"
     },
     {
       "file": "part-035.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-035.json",
+      "key": "catalog/fbf087e45b90c8d7/part-035.json",
       "count": 400,
-      "sha256": "678ed9805bfac40a1cff053c6cc609225b5469fe747f3e35458a871892bd1423"
+      "sha256": "f91df68efb33d85a82225534a837c348b6c926621e748b8e64d1f229bf3a8a44"
     },
     {
       "file": "part-036.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-036.json",
+      "key": "catalog/fbf087e45b90c8d7/part-036.json",
       "count": 400,
-      "sha256": "72cf99109fa4fc81917f8abd628b813fc607eef094d31e73203c1af8b4c5211f"
+      "sha256": "33530666e6be81518dedc86eef96e5754cf9aca537e3ecdd89366850d3a351a3"
     },
     {
       "file": "part-037.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-037.json",
+      "key": "catalog/fbf087e45b90c8d7/part-037.json",
       "count": 400,
-      "sha256": "359cb39a8ac213fb5df9c06c603e19022cd89606dd778b7de4d53b38ed15a731"
+      "sha256": "95020b57940f6fccb6135aecc9efa2ce4ae79e9321be5129c7a308e9f21b6faf"
     },
     {
       "file": "part-038.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-038.json",
+      "key": "catalog/fbf087e45b90c8d7/part-038.json",
       "count": 400,
-      "sha256": "99ca032cb90cf4dec2db81b8dd7cb3ba53aca516f8b141ecc71cc49532fdf303"
+      "sha256": "27390d0b80e2c9c76a1f41c73a27dd03a5cd2ac130911493a5a183349f3e2f2d"
     },
     {
       "file": "part-039.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-039.json",
+      "key": "catalog/fbf087e45b90c8d7/part-039.json",
       "count": 400,
-      "sha256": "1acecb4c6998fd4539b1e6c359e9299e15dcea8146a7ca0fd1f3eed0fc756f36"
+      "sha256": "48b54bdf6ba0d2f32834ddbb24568d5d42b0cf33bf3db9fafde23e245f41e744"
     },
     {
       "file": "part-040.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-040.json",
+      "key": "catalog/fbf087e45b90c8d7/part-040.json",
       "count": 400,
-      "sha256": "4444c90f6b8b825d5cf8a3a1296a8ae71f0361fa7192f6ef16e95cd3f26fa33a"
+      "sha256": "ee19664dac7b709a7f174224c1285c07f1a14d8930f58a641a85bf66d1a4ee7a"
     },
     {
       "file": "part-041.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-041.json",
+      "key": "catalog/fbf087e45b90c8d7/part-041.json",
       "count": 400,
-      "sha256": "6a1b039fc9601149060adb54e1017e5b37b3d775657dd0f1b07b82ad0d460798"
+      "sha256": "c1c66d141d383fca0fee8a6c01134d674274b5475d8b878c1da08397bfc785de"
     },
     {
       "file": "part-042.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-042.json",
+      "key": "catalog/fbf087e45b90c8d7/part-042.json",
       "count": 400,
-      "sha256": "487b542ea2b35a2ee1fce3ab13105ea044242564f5b5acd3f80ff2a58944b960"
+      "sha256": "bf85a95a3275305944370f7a1bc837b8843e2932b08d263e2877eafd5a1bb9c5"
     },
     {
       "file": "part-043.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-043.json",
+      "key": "catalog/fbf087e45b90c8d7/part-043.json",
       "count": 400,
-      "sha256": "8219feeef29808e568531073c0a4ff6f1c325d75fb9f10d607bc90f462b2eed7"
+      "sha256": "7af3306d3aa5631507e5696ddbc1ca38a4ec0d55e179814b5b0180320d431cda"
     },
     {
       "file": "part-044.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-044.json",
+      "key": "catalog/fbf087e45b90c8d7/part-044.json",
       "count": 400,
-      "sha256": "32558f4fd86531a9eb248e43377c7345d297e4327284f4d3b86132e8a1ff239e"
+      "sha256": "23e46a3773df2551653f95265c7bf403e662ff95da1120aa02899c279dd68b01"
     },
     {
       "file": "part-045.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-045.json",
+      "key": "catalog/fbf087e45b90c8d7/part-045.json",
       "count": 400,
-      "sha256": "2c7fbc59938994c3fa78685455f38c908dbcc58ddc8e3e5358773fef00ab971b"
+      "sha256": "2bcd31cf79bc64069e7b1f7d4ee936c0a205eb6c66994c9e6e68b91a4060b271"
     },
     {
       "file": "part-046.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-046.json",
-      "count": 400,
-      "sha256": "8c13bcd4ca7fba77ed848936d231a6f26512d9f16c5ce32ab2be316d931a7857"
-    },
-    {
-      "file": "part-047.json.gz",
-      "key": "catalog/9b17e69c1c08994c/part-047.json",
-      "count": 339,
-      "sha256": "ee138af28d64c663266372c3b12496f3f7daa0b2991f8d063337e191245a01f5"
+      "key": "catalog/fbf087e45b90c8d7/part-046.json",
+      "count": 390,
+      "sha256": "0bd69525e5330ec1af1065e67e5498bb588055958477b6eead7d106db9cd0753"
     }
   ]
 }
