@@ -1201,5 +1201,74 @@
     },
     "submissionAction": "none",
     "evidenceLocal": "output/maintenance/2026-11-23/provider-access.json"
+  },
+  {
+    "at": "2026-11-30T02:49:42.029Z",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "ef56e0cc9ef81720a0b6f515ed8c6dda5b367f48",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "actual_indexation_read_only",
+    "status": "indexed",
+    "homepageIndexed": true,
+    "lastCrawlDisplayed": "Oct 31, 2026, 12:42:18 PM",
+    "lastCrawlTimezone": null,
+    "pageFetch": "Successful",
+    "crawlAllowed": true,
+    "indexingAllowed": true,
+    "userCanonical": "https://prompt.genedai.me/",
+    "googleSelectedCanonical": "Inspected URL",
+    "siteIndexedPageCount": null,
+    "evidenceLocal": [
+      "output/maintenance/2026-11-30/google-inspection.txt",
+      "output/maintenance/2026-11-30/google-inspection.png"
+    ],
+    "limitations": "Whole genedai.me property totals were not used as subdomain counts."
+  },
+  {
+    "at": "2026-11-30T02:49:42.029Z",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "ef56e0cc9ef81720a0b6f515ed8c6dda5b367f48",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "exact_host_search_performance_read_only",
+    "status": "report_read",
+    "performance": {
+      "dateFromDisplayed": "2026-11-21",
+      "dateToDisplayed": "2026-11-27",
+      "dateTimezone": null,
+      "hostRegex": "^https://prompt\\.genedai\\.me/",
+      "clicks": 0,
+      "impressions": 0,
+      "queryRows": 0,
+      "lastUpdateDisplayed": "3 hours ago",
+      "limitations": "Official filtered report; totals may be partial and delayed. Zero displayed position is not an actual ranking."
+    },
+    "evidenceLocal": [
+      "output/maintenance/2026-11-30/google-performance.txt",
+      "output/maintenance/2026-11-30/google-performance.png",
+      "output/maintenance/2026-11-30/google-performance-scope.txt"
+    ]
+  },
+  {
+    "at": "2026-11-30T02:49:42.029Z",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "ef56e0cc9ef81720a0b6f515ed8c6dda5b367f48",
+    "submissionAction": "none",
+    "provider": "Bing Webmaster Tools",
+    "property": "https://prompt.genedai.me/",
+    "kind": "provider_access_check",
+    "status": "unknown_property_not_available_in_current_account",
+    "homepageIndexed": null,
+    "siteIndexedPageCount": null,
+    "currentHostSearchPerformance": null,
+    "evidence": "Existing Google session signed into Bing without new permissions. The current account website selector did not list prompt.genedai.me. No exact-site report was readable.",
+    "evidenceLocal": [
+      "output/maintenance/2026-11-30/bing-property-access.txt",
+      "output/maintenance/2026-11-30/bing-property-access.png"
+    ],
+    "limitations": "Current account property selector is not evidence that the site was removed globally or that it has zero indexed URLs."
   }
 ]
