@@ -1,0 +1,2004 @@
+{
+  "at": "2026-12-07T02:54:47.120681+00:00",
+  "status": "security_patch_published_catalog_held",
+  "baseline": {
+    "checkout": "b76be209c0ff18a0d5c9102ea8ff8375243ef06d",
+    "initiallyClean": true,
+    "live": {
+      "project": "image-prompt",
+      "commit": "c5cd47b31899ba438e4d3e049299ddcc981aa58d",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-11-23",
+      "contentUpdatedAt": "2026-11-23",
+      "catalogSnapshotDate": "2026-11-23",
+      "cases": 19264,
+      "originalCases": 474,
+      "opennanaCases": 18790,
+      "contentRelease": "fbf087e45b90c8d7",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "rollback": {
+      "id": "e9777fa4-652c-473d-ad95-e63755a8f3e5",
+      "source": "wrangler",
+      "strategy": "percentage",
+      "author_email": "daiq@live.cn",
+      "annotations": {
+        "workers/triggered_by": "deployment"
+      },
+      "versions": [
+        {
+          "version_id": "bb35a866-5c14-4fef-b37c-1201232874b3",
+          "percentage": 100
+        }
+      ],
+      "created_on": "2026-11-30T03:39:20.266676Z"
+    }
+  },
+  "security": {
+    "advisory": "GHSA-37g9-w4hg-h9qr",
+    "upstream": "https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr",
+    "affectedDependency": "ws 8.21.0",
+    "patchedDependency": "ws 8.23.0",
+    "path": [
+      "wrangler 4.151.1",
+      "miniflare 5.20261012.1-beta",
+      "ws"
+    ],
+    "distinctAdvisoriesFixed": 1,
+    "auditHighFindingsBefore": 3,
+    "auditFindingsAfter": 0,
+    "changes": [
+      "Exact ws override in package.json",
+      "Single ws lockfile node version, registry URL and integrity"
+    ],
+    "scope": "Development toolchain. The finding does not establish production Worker exploitation. Wrangler and the existing undici override remain pinned.",
+    "before": {
+      "auditReportVersion": 2,
+      "vulnerabilities": {
+        "miniflare": {
+          "name": "miniflare",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            "ws"
+          ],
+          "effects": [
+            "wrangler"
+          ],
+          "range": "<=0.0.0-fff677e35 || 3.20250204.0 - 5.20261129.0-beta",
+          "nodes": [
+            "node_modules/miniflare"
+          ],
+          "fixAvailable": {
+            "name": "wrangler",
+            "version": "4.171.0",
+            "isSemVerMajor": false
+          }
+        },
+        "wrangler": {
+          "name": "wrangler",
+          "severity": "high",
+          "isDirect": true,
+          "via": [
+            "miniflare"
+          ],
+          "effects": [],
+          "range": "<=0.0.0-kickoff-demo || 3.108.0 - 4.170.0",
+          "nodes": [
+            "node_modules/wrangler"
+          ],
+          "fixAvailable": {
+            "name": "wrangler",
+            "version": "4.171.0",
+            "isSemVerMajor": false
+          }
+        },
+        "ws": {
+          "name": "ws",
+          "severity": "high",
+          "isDirect": false,
+          "via": [
+            {
+              "source": 1251030,
+              "name": "ws",
+              "dependency": "ws",
+              "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+              "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+              "severity": "high",
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ],
+              "cvss": {
+                "score": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+              },
+              "range": ">=8.0.0 <8.23.0"
+            }
+          ],
+          "effects": [
+            "miniflare"
+          ],
+          "range": "8.0.0 - 8.22.2",
+          "nodes": [
+            "node_modules/ws"
+          ],
+          "fixAvailable": {
+            "name": "wrangler",
+            "version": "4.171.0",
+            "isSemVerMajor": false
+          }
+        }
+      },
+      "metadata": {
+        "vulnerabilities": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 3,
+          "critical": 0,
+          "total": 3
+        },
+        "dependencies": {
+          "prod": 1,
+          "dev": 91,
+          "optional": 60,
+          "peer": 0,
+          "peerOptional": 0,
+          "total": 91
+        }
+      }
+    },
+    "after": {
+      "auditReportVersion": 2,
+      "vulnerabilities": {},
+      "metadata": {
+        "vulnerabilities": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "dependencies": {
+          "prod": 1,
+          "dev": 91,
+          "optional": 60,
+          "peer": 0,
+          "peerOptional": 0,
+          "total": 91
+        }
+      }
+    }
+  },
+  "publication": {
+    "at": "2026-12-07T02:52:30.114Z",
+    "status": "published_verified",
+    "nativeBuild": {
+      "name": "Workers Builds: image-prompt",
+      "head_sha": "fc02a0b0db59bba6e2cca441e753f7e01509c149",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/9a396137-fa87-42d6-a059-a16dadd73067",
+      "started_at": "2026-12-07T02:51:12Z",
+      "completed_at": "2026-12-07T02:51:12Z",
+      "app": "cloudflare-workers-and-pages"
+    },
+    "deployment": {
+      "id": "d2936369-669f-4fd3-a448-188855a82776",
+      "createdAt": "2026-12-07T02:51:00.053139Z",
+      "versions": [
+        {
+          "version_id": "2278c3ab-6668-494a-8ac7-a20c3be4fbb1",
+          "percentage": 100
+        }
+      ]
+    },
+    "buildInfo": {
+      "project": "image-prompt",
+      "commit": "fc02a0b0db59bba6e2cca441e753f7e01509c149",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-11-23",
+      "contentUpdatedAt": "2026-11-23",
+      "catalogSnapshotDate": "2026-11-23",
+      "cases": 19264,
+      "originalCases": 474,
+      "opennanaCases": 18790,
+      "contentRelease": "fbf087e45b90c8d7",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "readiness": [
+      {
+        "status": "ready",
+        "at": "2026-11-23T02:34:46.313Z",
+        "releaseId": "fbf087e45b90c8d7",
+        "caseCount": 19264,
+        "objectCount": 50,
+        "remoteCount": 19264,
+        "indexedCount": 19264
+      },
+      {
+        "status": "ready",
+        "at": "2026-11-30T03:32:14.119Z",
+        "releaseId": "9b17e69c1c08994c",
+        "caseCount": 19613,
+        "objectCount": 51,
+        "remoteCount": 19613,
+        "indexedCount": 19613
+      }
+    ],
+    "githubActionsEnabled": false,
+    "contentAndApplicationFilesChanged": false,
+    "publicationScope": "Only package.json and package-lock.json: ws 8.23.0 development-toolchain security pin. Catalog publication hold remains in effect."
+  },
+  "verification": {
+    "unitApi": 32,
+    "realLocalHosting": 20,
+    "standardLive": 52,
+    "healthBefore": {
+      "at": "2026-12-07T02:45:02.752Z",
+      "status": "healthy",
+      "origin": "https://prompt.genedai.me",
+      "buildInfo": {
+        "project": "image-prompt",
+        "commit": "c5cd47b31899ba438e4d3e049299ddcc981aa58d",
+        "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+        "snapshotDate": "2026-11-23",
+        "contentUpdatedAt": "2026-11-23",
+        "catalogSnapshotDate": "2026-11-23",
+        "cases": 19264,
+        "originalCases": 474,
+        "opennanaCases": 18790,
+        "contentRelease": "fbf087e45b90c8d7",
+        "categories": 23,
+        "canonicalOrigin": "https://prompt.genedai.me",
+        "interfaceLanguages": [
+          "zh-CN",
+          "en"
+        ],
+        "searchSubmissions": {
+          "policy": "listing-landings-v1",
+          "urlCount": 52
+        }
+      },
+      "probes": [
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1415,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 275,
+          "bytes": 52641,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 480,
+          "bytes": 37822,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/en/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 293,
+          "bytes": 33523,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/categories/product/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 490,
+          "bytes": 51472,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+          "status": 200,
+          "ms": 306,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/robots.txt",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 373,
+          "bytes": 71,
+          "contentType": "text/plain",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/sitemap.xml",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 255,
+          "bytes": 15307,
+          "contentType": "application/xml",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/api/v1/releases/fbf087e45b90c8d7",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 3720,
+          "bytes": 157,
+          "contentType": "application/json; charset=utf-8",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 585,
+          "bytes": 5569,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 406,
+          "bytes": 5272,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/build-info.json",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 261,
+          "bytes": 597,
+          "contentType": "application/json",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        }
+      ],
+      "failures": [],
+      "warnings": [],
+      "submissionsPerformed": 0,
+      "limitations": [
+        "Synthetic User-Agent tests do not establish genuine Bingbot access or actual indexation.",
+        "Response timings are local synthetic observations, not field Core Web Vitals or traffic metrics.",
+        "Applicable robots agent groups require review if root-blocking rules are detected."
+      ]
+    },
+    "healthAfter": {
+      "at": "2026-12-07T02:52:24.371Z",
+      "status": "healthy",
+      "origin": "https://prompt.genedai.me",
+      "buildInfo": {
+        "project": "image-prompt",
+        "commit": "fc02a0b0db59bba6e2cca441e753f7e01509c149",
+        "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+        "snapshotDate": "2026-11-23",
+        "contentUpdatedAt": "2026-11-23",
+        "catalogSnapshotDate": "2026-11-23",
+        "cases": 19264,
+        "originalCases": 474,
+        "opennanaCases": 18790,
+        "contentRelease": "fbf087e45b90c8d7",
+        "categories": 23,
+        "canonicalOrigin": "https://prompt.genedai.me",
+        "interfaceLanguages": [
+          "zh-CN",
+          "en"
+        ],
+        "searchSubmissions": {
+          "policy": "listing-landings-v1",
+          "urlCount": 52
+        }
+      },
+      "probes": [
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 1309,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 301,
+          "bytes": 52641,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 604,
+          "bytes": 37822,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/en/prompts/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 467,
+          "bytes": 33523,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": "STATIC"
+        },
+        {
+          "path": "/categories/product/",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 413,
+          "bytes": 51472,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/",
+          "method": "GET",
+          "userAgent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+          "status": 200,
+          "ms": 314,
+          "bytes": 63075,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/robots.txt",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 252,
+          "bytes": 71,
+          "contentType": "text/plain",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/sitemap.xml",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 256,
+          "bytes": 15307,
+          "contentType": "application/xml",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/api/v1/releases/fbf087e45b90c8d7",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 689,
+          "bytes": 157,
+          "contentType": "application/json; charset=utf-8",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 273,
+          "bytes": 5569,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/en/health-check-missing-page",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 404,
+          "ms": 469,
+          "bytes": 5272,
+          "contentType": "text/html",
+          "xRobots": null,
+          "mitigated": null,
+          "catalogCache": null
+        },
+        {
+          "path": "/build-info.json",
+          "method": "GET",
+          "userAgent": "default",
+          "status": 200,
+          "ms": 275,
+          "bytes": 597,
+          "contentType": "application/json",
+          "xRobots": "noindex, follow",
+          "mitigated": null,
+          "catalogCache": null
+        }
+      ],
+      "failures": [],
+      "warnings": [],
+      "submissionsPerformed": 0,
+      "limitations": [
+        "Synthetic User-Agent tests do not establish genuine Bingbot access or actual indexation.",
+        "Response timings are local synthetic observations, not field Core Web Vitals or traffic metrics.",
+        "Applicable robots agent groups require review if root-blocking rules are detected."
+      ]
+    },
+    "scope": "No content release changed. Complete live export downloads were not repeated for this dependency-only change; real local compressed-export fixtures and standard live streaming probes passed."
+  },
+  "catalog": {
+    "activeRelease": "fbf087e45b90c8d7",
+    "activeCases": 19264,
+    "sourceAcquisition": {
+      "at": "2026-12-07T02:46:36.298Z",
+      "reportedTotal": 25868,
+      "manifestCount": 25868,
+      "publicDetailCount": 20213,
+      "paidExcludedCount": 5655,
+      "cached": 19878,
+      "failed": [],
+      "authorization": "Project maintainer confirmed full redistribution authorization on 2026-10-20. This does not bypass source access controls."
+    },
+    "heldCandidate": {
+      "baselineRelease": "fbf087e45b90c8d7",
+      "candidateRelease": "83a566a15803399c",
+      "originalCases": 474,
+      "previousExpansionCases": 18790,
+      "candidateExpansionCases": 19472,
+      "candidateTotalCases": 19946,
+      "addedCount": 682,
+      "removedIds": [],
+      "coreChanges": [],
+      "otherContentChanges": [],
+      "additionalCitationChanges": [
+        "opennana-25481",
+        "opennana-19857",
+        "opennana-9130",
+        "opennana-11319",
+        "opennana-12635",
+        "opennana-6976",
+        "opennana-29760",
+        "opennana-29811"
+      ],
+      "manifest": {
+        "snapshotDate": "2026-12-07",
+        "acquisitionCompletedAt": "2026-12-07T02:46:36.298Z",
+        "releaseId": "83a566a15803399c",
+        "source": "https://opennana.com/awesome-prompt-gallery",
+        "fetchedAt": "2026-12-07T02:46:05.153Z",
+        "reportedTotal": 25868,
+        "manifestCount": 25868,
+        "freeCount": 20213,
+        "paidExcluded": 5655,
+        "downloadedFree": 20213,
+        "imported": 19472,
+        "duplicates": 704,
+        "excluded": 37,
+        "missing": 0,
+        "mediaCounts": {
+          "image": 18880,
+          "video": 592
+        },
+        "sourceDomains": [
+          "x.com",
+          "mp.weixin.qq.com"
+        ],
+        "repairedSourceUrls": 1,
+        "exclusionReasons": {
+          "profile_only_no_original_post": 1,
+          "no_public_original_source": 36
+        },
+        "policy": "Only free, unlocked full prompts with attributed public original URLs. Paid and non-public sources excluded by maintainer instruction. Redistribution authorization confirmed by maintainer 2026-10-20; original creator rights retained. Source URLs are references, not independently verified authorship or current availability."
+      },
+      "gatePassed": true,
+      "limitations": "Zero removed/changed core or other content is the automatic gate. Any actual upstream content/access change requires explicit evidence-backed review before release; no case is silently replaced.",
+      "volatileMetadataChangedCount": 16370,
+      "newCaseIds": [
+        "opennana-30534",
+        "opennana-30541",
+        "opennana-30542",
+        "opennana-30506",
+        "opennana-30510",
+        "opennana-30507",
+        "opennana-30504",
+        "opennana-30509",
+        "opennana-30520",
+        "opennana-30503",
+        "opennana-30505",
+        "opennana-30512",
+        "opennana-30513",
+        "opennana-30508",
+        "opennana-30518",
+        "opennana-30516",
+        "opennana-30515",
+        "opennana-30522",
+        "opennana-30511",
+        "opennana-30517",
+        "opennana-30521",
+        "opennana-30514",
+        "opennana-30519",
+        "opennana-30485",
+        "opennana-30478",
+        "opennana-30499",
+        "opennana-30501",
+        "opennana-30479",
+        "opennana-30484",
+        "opennana-30486",
+        "opennana-30494",
+        "opennana-30490",
+        "opennana-30498",
+        "opennana-30487",
+        "opennana-30497",
+        "opennana-30496",
+        "opennana-30502",
+        "opennana-30482",
+        "opennana-30488",
+        "opennana-30495",
+        "opennana-30493",
+        "opennana-30483",
+        "opennana-30500",
+        "opennana-30489",
+        "opennana-30491",
+        "opennana-30476",
+        "opennana-30480",
+        "opennana-30481",
+        "opennana-30450",
+        "opennana-30444",
+        "opennana-30447",
+        "opennana-30455",
+        "opennana-30445",
+        "opennana-30452",
+        "opennana-30446",
+        "opennana-30453",
+        "opennana-30442",
+        "opennana-30439",
+        "opennana-30457",
+        "opennana-30456",
+        "opennana-30448",
+        "opennana-30451",
+        "opennana-30440",
+        "opennana-30441",
+        "opennana-30449",
+        "opennana-30454",
+        "opennana-30443",
+        "opennana-30458",
+        "opennana-30649",
+        "opennana-30651",
+        "opennana-30652",
+        "opennana-30653",
+        "opennana-30408",
+        "opennana-30417",
+        "opennana-30409",
+        "opennana-30423",
+        "opennana-30412",
+        "opennana-30425",
+        "opennana-30413",
+        "opennana-30415",
+        "opennana-30419",
+        "opennana-30422",
+        "opennana-30410",
+        "opennana-30426",
+        "opennana-30411",
+        "opennana-30424",
+        "opennana-30414",
+        "opennana-30420",
+        "opennana-30428",
+        "opennana-30429",
+        "opennana-30421",
+        "opennana-30427",
+        "opennana-30492",
+        "opennana-30469",
+        "opennana-30472",
+        "opennana-30475",
+        "opennana-30384",
+        "opennana-30393",
+        "opennana-30380",
+        "opennana-30227",
+        "opennana-30388",
+        "opennana-30381",
+        "opennana-30386",
+        "opennana-30230",
+        "opennana-30385",
+        "opennana-30382",
+        "opennana-30232",
+        "opennana-30229",
+        "opennana-30226",
+        "opennana-30228",
+        "opennana-30379",
+        "opennana-30233",
+        "opennana-30389",
+        "opennana-30387",
+        "opennana-30377",
+        "opennana-30390",
+        "opennana-30407",
+        "opennana-30416",
+        "opennana-30418",
+        "opennana-30383",
+        "opennana-30391",
+        "opennana-30392",
+        "opennana-30394",
+        "opennana-30395",
+        "opennana-30373",
+        "opennana-30306",
+        "opennana-30370",
+        "opennana-30356",
+        "opennana-30371",
+        "opennana-30234",
+        "opennana-30358",
+        "opennana-30359",
+        "opennana-30376",
+        "opennana-30366",
+        "opennana-30375",
+        "opennana-30360",
+        "opennana-30364",
+        "opennana-30361",
+        "opennana-30368",
+        "opennana-30372",
+        "opennana-30369",
+        "opennana-30235",
+        "opennana-30367",
+        "opennana-30355",
+        "opennana-30396",
+        "opennana-30362",
+        "opennana-30374",
+        "opennana-30354",
+        "opennana-30308",
+        "opennana-30344",
+        "opennana-30352",
+        "opennana-30339",
+        "opennana-30340",
+        "opennana-30341",
+        "opennana-30349",
+        "opennana-30353",
+        "opennana-30307",
+        "opennana-30346",
+        "opennana-30348",
+        "opennana-30309",
+        "opennana-30345",
+        "opennana-30347",
+        "opennana-30351",
+        "opennana-30350",
+        "opennana-30342",
+        "opennana-30343",
+        "opennana-30310",
+        "opennana-30363",
+        "opennana-30365",
+        "opennana-30378",
+        "opennana-30357",
+        "opennana-30330",
+        "opennana-30318",
+        "opennana-30314",
+        "opennana-30336",
+        "opennana-30338",
+        "opennana-30331",
+        "opennana-30316",
+        "opennana-30327",
+        "opennana-30313",
+        "opennana-30328",
+        "opennana-30325",
+        "opennana-30329",
+        "opennana-30334",
+        "opennana-30333",
+        "opennana-30311",
+        "opennana-30326",
+        "opennana-30317",
+        "opennana-30337",
+        "opennana-30324",
+        "opennana-30332",
+        "opennana-30312",
+        "opennana-30315",
+        "opennana-30319",
+        "opennana-30320",
+        "opennana-30321",
+        "opennana-30323",
+        "opennana-30289",
+        "opennana-30285",
+        "opennana-30286",
+        "opennana-30292",
+        "opennana-30287",
+        "opennana-30303",
+        "opennana-30293",
+        "opennana-30301",
+        "opennana-30294",
+        "opennana-30291",
+        "opennana-30288",
+        "opennana-30299",
+        "opennana-30304",
+        "opennana-30300",
+        "opennana-30282",
+        "opennana-30302",
+        "opennana-30290",
+        "opennana-30295",
+        "opennana-30305",
+        "opennana-30296",
+        "opennana-30264",
+        "opennana-30280",
+        "opennana-30273",
+        "opennana-30267",
+        "opennana-30238",
+        "opennana-30265",
+        "opennana-30281",
+        "opennana-30268",
+        "opennana-30274",
+        "opennana-30275",
+        "opennana-30271",
+        "opennana-30279",
+        "opennana-30276",
+        "opennana-30239",
+        "opennana-30278",
+        "opennana-30236",
+        "opennana-30270",
+        "opennana-30277",
+        "opennana-30269",
+        "opennana-30298",
+        "opennana-30297",
+        "opennana-30283",
+        "opennana-30284",
+        "opennana-30259",
+        "opennana-30249",
+        "opennana-30263",
+        "opennana-30256",
+        "opennana-30254",
+        "opennana-30260",
+        "opennana-30255",
+        "opennana-30245",
+        "opennana-30250",
+        "opennana-30241",
+        "opennana-30261",
+        "opennana-30247",
+        "opennana-30253",
+        "opennana-30257",
+        "opennana-30252",
+        "opennana-30243",
+        "opennana-30251",
+        "opennana-30258",
+        "opennana-30246",
+        "opennana-30262",
+        "opennana-30266",
+        "opennana-30272",
+        "opennana-30248",
+        "opennana-30231",
+        "opennana-30240",
+        "opennana-30242",
+        "opennana-30244",
+        "opennana-30085",
+        "opennana-30216",
+        "opennana-30219",
+        "opennana-30217",
+        "opennana-30210",
+        "opennana-30211",
+        "opennana-30204",
+        "opennana-30220",
+        "opennana-30218",
+        "opennana-30207",
+        "opennana-30208",
+        "opennana-30222",
+        "opennana-30213",
+        "opennana-30224",
+        "opennana-30203",
+        "opennana-30205",
+        "opennana-30223",
+        "opennana-30086",
+        "opennana-30084",
+        "opennana-30212",
+        "opennana-30202",
+        "opennana-30206",
+        "opennana-30209",
+        "opennana-30214",
+        "opennana-30215",
+        "opennana-30221",
+        "opennana-30185",
+        "opennana-30180",
+        "opennana-30188",
+        "opennana-30193",
+        "opennana-30195",
+        "opennana-30196",
+        "opennana-30199",
+        "opennana-30183",
+        "opennana-30179",
+        "opennana-30190",
+        "opennana-30200",
+        "opennana-30192",
+        "opennana-30189",
+        "opennana-30201",
+        "opennana-30191",
+        "opennana-30194",
+        "opennana-30182",
+        "opennana-30198",
+        "opennana-30186",
+        "opennana-30197",
+        "opennana-30090",
+        "opennana-30173",
+        "opennana-30165",
+        "opennana-30176",
+        "opennana-30171",
+        "opennana-30092",
+        "opennana-30163",
+        "opennana-30166",
+        "opennana-30169",
+        "opennana-30161",
+        "opennana-30091",
+        "opennana-30178",
+        "opennana-30162",
+        "opennana-30175",
+        "opennana-30174",
+        "opennana-30177",
+        "opennana-30167",
+        "opennana-30168",
+        "opennana-30088",
+        "opennana-30170",
+        "opennana-30322",
+        "opennana-30335",
+        "opennana-30187",
+        "opennana-30184",
+        "opennana-30181",
+        "opennana-30164",
+        "opennana-30172",
+        "opennana-30147",
+        "opennana-30146",
+        "opennana-30157",
+        "opennana-30151",
+        "opennana-30142",
+        "opennana-30149",
+        "opennana-30144",
+        "opennana-30141",
+        "opennana-30156",
+        "opennana-30140",
+        "opennana-30148",
+        "opennana-30150",
+        "opennana-30153",
+        "opennana-30154",
+        "opennana-30152",
+        "opennana-30159",
+        "opennana-30160",
+        "opennana-30143",
+        "opennana-30155",
+        "opennana-30145",
+        "opennana-30124",
+        "opennana-30136",
+        "opennana-30137",
+        "opennana-30096",
+        "opennana-30120",
+        "opennana-30094",
+        "opennana-30121",
+        "opennana-30133",
+        "opennana-30129",
+        "opennana-30132",
+        "opennana-30099",
+        "opennana-30097",
+        "opennana-30127",
+        "opennana-30095",
+        "opennana-30135",
+        "opennana-30126",
+        "opennana-30125",
+        "opennana-30131",
+        "opennana-30130",
+        "opennana-30139",
+        "opennana-30158",
+        "opennana-30122",
+        "opennana-30123",
+        "opennana-30128",
+        "opennana-30134",
+        "opennana-30138",
+        "opennana-30111",
+        "opennana-30112",
+        "opennana-30114",
+        "opennana-30103",
+        "opennana-30105",
+        "opennana-30115",
+        "opennana-30109",
+        "opennana-30116",
+        "opennana-30107",
+        "opennana-30108",
+        "opennana-30102",
+        "opennana-30113",
+        "opennana-30118",
+        "opennana-30100",
+        "opennana-30110",
+        "opennana-30119",
+        "opennana-30117",
+        "opennana-30101",
+        "opennana-30106",
+        "opennana-30104",
+        "opennana-30082",
+        "opennana-30083",
+        "opennana-30087",
+        "opennana-30089",
+        "opennana-30093",
+        "opennana-30098",
+        "opennana-30069",
+        "opennana-30078",
+        "opennana-30059",
+        "opennana-30062",
+        "opennana-30070",
+        "opennana-30068",
+        "opennana-30075",
+        "opennana-30072",
+        "opennana-30071",
+        "opennana-30064",
+        "opennana-30061",
+        "opennana-30058",
+        "opennana-30079",
+        "opennana-30067",
+        "opennana-30066",
+        "opennana-30076",
+        "opennana-30077",
+        "opennana-30063",
+        "opennana-30065",
+        "opennana-30041",
+        "opennana-30050",
+        "opennana-30051",
+        "opennana-30044",
+        "opennana-29867",
+        "opennana-30053",
+        "opennana-30043",
+        "opennana-30048",
+        "opennana-30054",
+        "opennana-29869",
+        "opennana-30049",
+        "opennana-30042",
+        "opennana-30047",
+        "opennana-30046",
+        "opennana-30056",
+        "opennana-30045",
+        "opennana-30057",
+        "opennana-30052",
+        "opennana-30055",
+        "opennana-30073",
+        "opennana-30074",
+        "opennana-30060",
+        "opennana-30023",
+        "opennana-30028",
+        "opennana-30037",
+        "opennana-30030",
+        "opennana-30021",
+        "opennana-30034",
+        "opennana-30022",
+        "opennana-30039",
+        "opennana-30029",
+        "opennana-30027",
+        "opennana-30040",
+        "opennana-30033",
+        "opennana-30031",
+        "opennana-30032",
+        "opennana-30024",
+        "opennana-30036",
+        "opennana-30038",
+        "opennana-30035",
+        "opennana-30026",
+        "opennana-30025",
+        "opennana-30006",
+        "opennana-30003",
+        "opennana-30015",
+        "opennana-30005",
+        "opennana-30011",
+        "opennana-30018",
+        "opennana-30016",
+        "opennana-30010",
+        "opennana-30013",
+        "opennana-29870",
+        "opennana-30017",
+        "opennana-30020",
+        "opennana-30000",
+        "opennana-30019",
+        "opennana-30004",
+        "opennana-30009",
+        "opennana-30007",
+        "opennana-30008",
+        "opennana-30014",
+        "opennana-30012",
+        "opennana-29990",
+        "opennana-29875",
+        "opennana-29871",
+        "opennana-29985",
+        "opennana-29989",
+        "opennana-29991",
+        "opennana-29992",
+        "opennana-29987",
+        "opennana-29999",
+        "opennana-29873",
+        "opennana-29995",
+        "opennana-29872",
+        "opennana-29874",
+        "opennana-29984",
+        "opennana-29876",
+        "opennana-29997",
+        "opennana-29998",
+        "opennana-29986",
+        "opennana-29993",
+        "opennana-29988",
+        "opennana-29994",
+        "opennana-29996",
+        "opennana-30001",
+        "opennana-30002",
+        "opennana-29977",
+        "opennana-29970",
+        "opennana-29965",
+        "opennana-29967",
+        "opennana-29966",
+        "opennana-29968",
+        "opennana-29963",
+        "opennana-29972",
+        "opennana-29964",
+        "opennana-29974",
+        "opennana-29976",
+        "opennana-29978",
+        "opennana-29975",
+        "opennana-29973",
+        "opennana-29969",
+        "opennana-29982",
+        "opennana-29981",
+        "opennana-29979",
+        "opennana-29983",
+        "opennana-29980",
+        "opennana-29879",
+        "opennana-29890",
+        "opennana-29891",
+        "opennana-29893",
+        "opennana-29892",
+        "opennana-29881",
+        "opennana-29883",
+        "opennana-29887",
+        "opennana-29878",
+        "opennana-29894",
+        "opennana-29896",
+        "opennana-29888",
+        "opennana-29918",
+        "opennana-29880",
+        "opennana-29882",
+        "opennana-29889",
+        "opennana-29884",
+        "opennana-29877",
+        "opennana-29919",
+        "opennana-29895",
+        "opennana-29924",
+        "opennana-29962",
+        "opennana-29936",
+        "opennana-29925",
+        "opennana-29930",
+        "opennana-29933",
+        "opennana-29922",
+        "opennana-29934",
+        "opennana-29931",
+        "opennana-29923",
+        "opennana-29932",
+        "opennana-29927",
+        "opennana-29961",
+        "opennana-29920",
+        "opennana-29958",
+        "opennana-29960",
+        "opennana-29929",
+        "opennana-29937",
+        "opennana-29921",
+        "opennana-29959",
+        "opennana-29971",
+        "opennana-29926",
+        "opennana-29928",
+        "opennana-29907",
+        "opennana-29902",
+        "opennana-29906",
+        "opennana-29911",
+        "opennana-29909",
+        "opennana-29897",
+        "opennana-29910",
+        "opennana-29904",
+        "opennana-29913",
+        "opennana-29900",
+        "opennana-29898",
+        "opennana-29899",
+        "opennana-29916",
+        "opennana-29914",
+        "opennana-29908",
+        "opennana-29905",
+        "opennana-29901",
+        "opennana-29912",
+        "opennana-29915",
+        "opennana-29917",
+        "opennana-29956",
+        "opennana-29949",
+        "opennana-29941",
+        "opennana-29957",
+        "opennana-29947",
+        "opennana-29939",
+        "opennana-29944",
+        "opennana-29955",
+        "opennana-29946",
+        "opennana-29952",
+        "opennana-29950",
+        "opennana-29948",
+        "opennana-29951",
+        "opennana-29953",
+        "opennana-29938",
+        "opennana-29940",
+        "opennana-29945",
+        "opennana-29954",
+        "opennana-29942",
+        "opennana-29943",
+        "opennana-29903",
+        "opennana-29868",
+        "opennana-29885",
+        "opennana-29886",
+        "opennana-29855",
+        "opennana-29848",
+        "opennana-29864",
+        "opennana-29845",
+        "opennana-29861",
+        "opennana-29840",
+        "opennana-29860",
+        "opennana-29854",
+        "opennana-29859",
+        "opennana-29858",
+        "opennana-29843",
+        "opennana-29863",
+        "opennana-29857",
+        "opennana-29853",
+        "opennana-29841",
+        "opennana-29865",
+        "opennana-29851",
+        "opennana-29856",
+        "opennana-29862",
+        "opennana-29866",
+        "opennana-29732",
+        "opennana-29834",
+        "opennana-29827",
+        "opennana-29831",
+        "opennana-29829",
+        "opennana-29734",
+        "opennana-29733",
+        "opennana-29835",
+        "opennana-29837",
+        "opennana-29839",
+        "opennana-29830",
+        "opennana-29833",
+        "opennana-29828",
+        "opennana-29838",
+        "opennana-29842",
+        "opennana-29847",
+        "opennana-29849",
+        "opennana-29850",
+        "opennana-29737",
+        "opennana-29745",
+        "opennana-29747",
+        "opennana-29738",
+        "opennana-29752",
+        "opennana-29821",
+        "opennana-29743",
+        "opennana-29748",
+        "opennana-29746",
+        "opennana-29749",
+        "opennana-29742",
+        "opennana-29744",
+        "opennana-29741",
+        "opennana-29751",
+        "opennana-29753",
+        "opennana-29799",
+        "opennana-29824",
+        "opennana-29750",
+        "opennana-29826",
+        "opennana-29825"
+      ],
+      "sincePriorHeldCandidate": {
+        "previousAdded": 349,
+        "additionalEligible": 333,
+        "removedPriorHeld": 0
+      },
+      "snapshotManifest": {
+        "snapshotDate": "2026-12-07",
+        "acquisitionCompletedAt": "2026-12-07T02:46:36.298Z",
+        "releaseId": "83a566a15803399c",
+        "source": "https://opennana.com/awesome-prompt-gallery",
+        "fetchedAt": "2026-12-07T02:46:05.153Z",
+        "reportedTotal": 25868,
+        "manifestCount": 25868,
+        "freeCount": 20213,
+        "paidExcluded": 5655,
+        "downloadedFree": 20213,
+        "imported": 19472,
+        "duplicates": 704,
+        "excluded": 37,
+        "missing": 0,
+        "mediaCounts": {
+          "image": 18880,
+          "video": 592
+        },
+        "sourceDomains": [
+          "x.com",
+          "mp.weixin.qq.com"
+        ],
+        "repairedSourceUrls": 1,
+        "exclusionReasons": {
+          "profile_only_no_original_post": 1,
+          "no_public_original_source": 36
+        },
+        "policy": "Only free, unlocked full prompts with attributed public original URLs. Paid and non-public sources excluded by maintainer instruction. Redistribution authorization confirmed by maintainer 2026-10-20; original creator rights retained. Source URLs are references, not independently verified authorship or current availability.",
+        "shards": [
+          {
+            "file": "part-000.json.gz",
+            "key": "catalog/83a566a15803399c/part-000.json",
+            "count": 400,
+            "sha256": "1720b77e4e3c49d49e7f5b8681316bf2bb03b90fe627a7afe54a4f49ee32268c"
+          },
+          {
+            "file": "part-001.json.gz",
+            "key": "catalog/83a566a15803399c/part-001.json",
+            "count": 400,
+            "sha256": "99ad7a43d73c3f95ac2dbb97856b751b2099455ac3ea0ad97f46a3aa6bcfe8dd"
+          },
+          {
+            "file": "part-002.json.gz",
+            "key": "catalog/83a566a15803399c/part-002.json",
+            "count": 400,
+            "sha256": "1315d1a3ad60d1b2897ae1b56a00fd0628372008ebb55a7f6e1035cc26b54c0c"
+          },
+          {
+            "file": "part-003.json.gz",
+            "key": "catalog/83a566a15803399c/part-003.json",
+            "count": 400,
+            "sha256": "65927760a97959600cdb5a700086524f2d0cbeac7f48a2625d8d57247da91808"
+          },
+          {
+            "file": "part-004.json.gz",
+            "key": "catalog/83a566a15803399c/part-004.json",
+            "count": 400,
+            "sha256": "1e5840bbcf62feb96d285d11efc737f89ea1d4a821cfe0d34ef1d1e3f6c65b1c"
+          },
+          {
+            "file": "part-005.json.gz",
+            "key": "catalog/83a566a15803399c/part-005.json",
+            "count": 400,
+            "sha256": "bb4726b8892124f9ea6190ccda2f0f89b111ad9898e9779e74438d46d4a98568"
+          },
+          {
+            "file": "part-006.json.gz",
+            "key": "catalog/83a566a15803399c/part-006.json",
+            "count": 400,
+            "sha256": "18817025c28df632a0c2c4df8f149bf811217ce715e35b042086caf4e18efb08"
+          },
+          {
+            "file": "part-007.json.gz",
+            "key": "catalog/83a566a15803399c/part-007.json",
+            "count": 400,
+            "sha256": "c3ca9ae17c861e18bc9c22130afdc130f79d610ac119b54b754e3907ece3fb95"
+          },
+          {
+            "file": "part-008.json.gz",
+            "key": "catalog/83a566a15803399c/part-008.json",
+            "count": 400,
+            "sha256": "beee67cb71f6e0b9a6822613d21712adb718def8e11a43b469a3238973749bdd"
+          },
+          {
+            "file": "part-009.json.gz",
+            "key": "catalog/83a566a15803399c/part-009.json",
+            "count": 400,
+            "sha256": "786a7f96291d399d79573ef6113bb34dcb050797fbb01e8250d21ef084c2156c"
+          },
+          {
+            "file": "part-010.json.gz",
+            "key": "catalog/83a566a15803399c/part-010.json",
+            "count": 400,
+            "sha256": "238f25be7519a38bdcf790bcbfb8a12c0afc83967fddff7b1c93a92c8104ca07"
+          },
+          {
+            "file": "part-011.json.gz",
+            "key": "catalog/83a566a15803399c/part-011.json",
+            "count": 400,
+            "sha256": "ccc9359605f41dee6c071bf654d562d3ef187be471fd32276f2d631b54ca42e0"
+          },
+          {
+            "file": "part-012.json.gz",
+            "key": "catalog/83a566a15803399c/part-012.json",
+            "count": 400,
+            "sha256": "98d214a02ee1a27482b5daaea05d18b26420caa23926d29895b5713a66762a2e"
+          },
+          {
+            "file": "part-013.json.gz",
+            "key": "catalog/83a566a15803399c/part-013.json",
+            "count": 400,
+            "sha256": "38693afec9a6881808786d272d80a28ada54f86c6435d08fcf3aa29c2d423f1f"
+          },
+          {
+            "file": "part-014.json.gz",
+            "key": "catalog/83a566a15803399c/part-014.json",
+            "count": 400,
+            "sha256": "94338d989334045eb7a30397c0651f49d97597467ec0a14576d4aff91306204d"
+          },
+          {
+            "file": "part-015.json.gz",
+            "key": "catalog/83a566a15803399c/part-015.json",
+            "count": 400,
+            "sha256": "c99bca944e76b7251773d4c5880020d252486a5fa36e138961175a4e0972bb31"
+          },
+          {
+            "file": "part-016.json.gz",
+            "key": "catalog/83a566a15803399c/part-016.json",
+            "count": 400,
+            "sha256": "2e3def50981b2dc738ad22b7d6e7a5afa0d6eefc8bb13f866a8faf0878301b70"
+          },
+          {
+            "file": "part-017.json.gz",
+            "key": "catalog/83a566a15803399c/part-017.json",
+            "count": 400,
+            "sha256": "4a5c99caa66ed86167552757cb1dee2c47f9bc7427169e080d34160419dc6a89"
+          },
+          {
+            "file": "part-018.json.gz",
+            "key": "catalog/83a566a15803399c/part-018.json",
+            "count": 400,
+            "sha256": "b4b9d572c17a3f8e1fc19cdd78a3296f6f947d8e5a67ea70e6a08a82f768c720"
+          },
+          {
+            "file": "part-019.json.gz",
+            "key": "catalog/83a566a15803399c/part-019.json",
+            "count": 400,
+            "sha256": "bdc443e58a914fec16f5bf54a8697761dadf432c613b1f3ccf4960f4762e5476"
+          },
+          {
+            "file": "part-020.json.gz",
+            "key": "catalog/83a566a15803399c/part-020.json",
+            "count": 400,
+            "sha256": "df618d1886d805323470226b765ac3afe2efccf333c5967629270dfb6795eb9b"
+          },
+          {
+            "file": "part-021.json.gz",
+            "key": "catalog/83a566a15803399c/part-021.json",
+            "count": 400,
+            "sha256": "10ea831ffd8d38dc911775e67a140675614ba586f2d78a8bdca62e3aed29bf49"
+          },
+          {
+            "file": "part-022.json.gz",
+            "key": "catalog/83a566a15803399c/part-022.json",
+            "count": 400,
+            "sha256": "2b4da9c99600e44a075f9c669c6160a7f6cfd4856634a643a4cb7fd788134e8c"
+          },
+          {
+            "file": "part-023.json.gz",
+            "key": "catalog/83a566a15803399c/part-023.json",
+            "count": 400,
+            "sha256": "1b623db79928c57be3f4cbb0e5f7f69d891df746d06a20f1aa73317e1c1ebad9"
+          },
+          {
+            "file": "part-024.json.gz",
+            "key": "catalog/83a566a15803399c/part-024.json",
+            "count": 400,
+            "sha256": "211c6ecfafaf2da8890f0f180e45d08d3b3490041dc8b507c6211f14e63534e9"
+          },
+          {
+            "file": "part-025.json.gz",
+            "key": "catalog/83a566a15803399c/part-025.json",
+            "count": 400,
+            "sha256": "52e90c497a09ca0c5128c625f4f405b96da4850228c3007e7bd1c1237a320185"
+          },
+          {
+            "file": "part-026.json.gz",
+            "key": "catalog/83a566a15803399c/part-026.json",
+            "count": 400,
+            "sha256": "176bc223455594b94e0a04fbb8d3efe829118a2cdbf7ec7aa9494486e6ba0b00"
+          },
+          {
+            "file": "part-027.json.gz",
+            "key": "catalog/83a566a15803399c/part-027.json",
+            "count": 400,
+            "sha256": "c79523fb9b02d8b15c0dd68c5e79576dafd69995fc232ed9955527b903c9cc44"
+          },
+          {
+            "file": "part-028.json.gz",
+            "key": "catalog/83a566a15803399c/part-028.json",
+            "count": 400,
+            "sha256": "060010e9e4a4e8cdd7f38f1437682a158ee429373d44bdc9d581525940cdf8a7"
+          },
+          {
+            "file": "part-029.json.gz",
+            "key": "catalog/83a566a15803399c/part-029.json",
+            "count": 400,
+            "sha256": "6fbd40e3bb1a8dfeb93e43d9723d78da8319dbfd189cbaa2f166006560473699"
+          },
+          {
+            "file": "part-030.json.gz",
+            "key": "catalog/83a566a15803399c/part-030.json",
+            "count": 400,
+            "sha256": "4af6abebe6a1fc86abade7eebc6d397f9e5b284a0bd43258966388c35f44a28d"
+          },
+          {
+            "file": "part-031.json.gz",
+            "key": "catalog/83a566a15803399c/part-031.json",
+            "count": 400,
+            "sha256": "14b23c12237462aaaf535bcc872ec0ad4b5d1cbbe2eec83565587629c0aa6444"
+          },
+          {
+            "file": "part-032.json.gz",
+            "key": "catalog/83a566a15803399c/part-032.json",
+            "count": 400,
+            "sha256": "68ac0645a89281f5f6fa0e62fbe09ad3eb7961a43f9c9b26cc21ed8cb4739458"
+          },
+          {
+            "file": "part-033.json.gz",
+            "key": "catalog/83a566a15803399c/part-033.json",
+            "count": 400,
+            "sha256": "2ff1a3b5cf923765da9cfc5eb826cda455e8e50979f1ac70e868b6e750987722"
+          },
+          {
+            "file": "part-034.json.gz",
+            "key": "catalog/83a566a15803399c/part-034.json",
+            "count": 400,
+            "sha256": "ae372a71d27a76a5e6c0d1faf707a965780053e3256b6aac93422dc73c07c9ff"
+          },
+          {
+            "file": "part-035.json.gz",
+            "key": "catalog/83a566a15803399c/part-035.json",
+            "count": 400,
+            "sha256": "678ed9805bfac40a1cff053c6cc609225b5469fe747f3e35458a871892bd1423"
+          },
+          {
+            "file": "part-036.json.gz",
+            "key": "catalog/83a566a15803399c/part-036.json",
+            "count": 400,
+            "sha256": "72cf99109fa4fc81917f8abd628b813fc607eef094d31e73203c1af8b4c5211f"
+          },
+          {
+            "file": "part-037.json.gz",
+            "key": "catalog/83a566a15803399c/part-037.json",
+            "count": 400,
+            "sha256": "359cb39a8ac213fb5df9c06c603e19022cd89606dd778b7de4d53b38ed15a731"
+          },
+          {
+            "file": "part-038.json.gz",
+            "key": "catalog/83a566a15803399c/part-038.json",
+            "count": 400,
+            "sha256": "99ca032cb90cf4dec2db81b8dd7cb3ba53aca516f8b141ecc71cc49532fdf303"
+          },
+          {
+            "file": "part-039.json.gz",
+            "key": "catalog/83a566a15803399c/part-039.json",
+            "count": 400,
+            "sha256": "1acecb4c6998fd4539b1e6c359e9299e15dcea8146a7ca0fd1f3eed0fc756f36"
+          },
+          {
+            "file": "part-040.json.gz",
+            "key": "catalog/83a566a15803399c/part-040.json",
+            "count": 400,
+            "sha256": "4444c90f6b8b825d5cf8a3a1296a8ae71f0361fa7192f6ef16e95cd3f26fa33a"
+          },
+          {
+            "file": "part-041.json.gz",
+            "key": "catalog/83a566a15803399c/part-041.json",
+            "count": 400,
+            "sha256": "6a1b039fc9601149060adb54e1017e5b37b3d775657dd0f1b07b82ad0d460798"
+          },
+          {
+            "file": "part-042.json.gz",
+            "key": "catalog/83a566a15803399c/part-042.json",
+            "count": 400,
+            "sha256": "487b542ea2b35a2ee1fce3ab13105ea044242564f5b5acd3f80ff2a58944b960"
+          },
+          {
+            "file": "part-043.json.gz",
+            "key": "catalog/83a566a15803399c/part-043.json",
+            "count": 400,
+            "sha256": "8219feeef29808e568531073c0a4ff6f1c325d75fb9f10d607bc90f462b2eed7"
+          },
+          {
+            "file": "part-044.json.gz",
+            "key": "catalog/83a566a15803399c/part-044.json",
+            "count": 400,
+            "sha256": "32558f4fd86531a9eb248e43377c7345d297e4327284f4d3b86132e8a1ff239e"
+          },
+          {
+            "file": "part-045.json.gz",
+            "key": "catalog/83a566a15803399c/part-045.json",
+            "count": 400,
+            "sha256": "2c7fbc59938994c3fa78685455f38c908dbcc58ddc8e3e5358773fef00ab971b"
+          },
+          {
+            "file": "part-046.json.gz",
+            "key": "catalog/83a566a15803399c/part-046.json",
+            "count": 400,
+            "sha256": "64a81cfbd4fd0028d48f713ad215d00c710d27b8c836fa869780cba8125e7ea8"
+          },
+          {
+            "file": "part-047.json.gz",
+            "key": "catalog/83a566a15803399c/part-047.json",
+            "count": 400,
+            "sha256": "62d4be31caedb44b51b1a058e24bb35750dffcd6afc8477d67d6d705cbc31fad"
+          },
+          {
+            "file": "part-048.json.gz",
+            "key": "catalog/83a566a15803399c/part-048.json",
+            "count": 272,
+            "sha256": "5c097d8b4a52830ede932f0653ad61d2614b0098aecfae0e85fa0cc9aaa194b0"
+          }
+        ]
+      },
+      "storageSeededThisRun": false,
+      "published": false,
+      "reason": "Catalog publication hold retained because the November 30 native-build metadata/log APIs still return 403. Current security dependency update is a separate, bounded repair."
+    },
+    "audit": {
+      "allPublishedDetailsMatched": 19472,
+      "changedExistingFields": {
+        "sourceUpdatedAt": 16308,
+        "sourceGalleryViews": 16305,
+        "sourceGalleryLikes": 1156,
+        "isRecent": 1028,
+        "additionalSources": 8
+      },
+      "newMedia": {
+        "image": 682
+      },
+      "newCitationHosts": {
+        "x.com": 682
+      },
+      "citationChanges": [
+        {
+          "id": "opennana-25481",
+          "added": 1,
+          "removed": 0,
+          "reorderedOnly": false
+        },
+        {
+          "id": "opennana-19857",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-9130",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-11319",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-12635",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-6976",
+          "added": 0,
+          "removed": 0,
+          "reorderedOnly": true
+        },
+        {
+          "id": "opennana-29760",
+          "added": 1,
+          "removed": 0,
+          "reorderedOnly": false
+        },
+        {
+          "id": "opennana-29811",
+          "added": 1,
+          "removed": 0,
+          "reorderedOnly": false
+        }
+      ]
+    },
+    "fixtureLocal": ".cache/maintenance/2026-12-07/candidate",
+    "newD1R2WritesPerformed": false,
+    "heldNovember30StorageStillReady": {
+      "status": "ready",
+      "at": "2026-11-30T03:32:14.119Z",
+      "releaseId": "9b17e69c1c08994c",
+      "caseCount": 19613,
+      "objectCount": 51,
+      "remoteCount": 19613,
+      "indexedCount": 19613
+    },
+    "publicationHold": "The November 30 failed build remains undiagnosed. Repeated metadata/log API reads still return 403/12004. No content publication retry, credential expansion or redeployment of that candidate was attempted."
+  },
+  "search": {
+    "observations": [
+      {
+        "at": "2026-12-07T02:46:59.672Z",
+        "url": "https://prompt.genedai.me/",
+        "sourceCommit": "c5cd47b31899ba438e4d3e049299ddcc981aa58d",
+        "submissionAction": "none",
+        "provider": "Google Search Console",
+        "property": "sc-domain:genedai.me",
+        "kind": "actual_indexation_read_only",
+        "status": "indexed",
+        "homepageIndexed": true,
+        "lastCrawlDisplayed": "Oct 31, 2026, 12:42:18 PM",
+        "lastCrawlTimezone": null,
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "userCanonical": "https://prompt.genedai.me/",
+        "googleSelectedCanonical": "Inspected URL",
+        "siteIndexedPageCount": null,
+        "evidenceLocal": [
+          "output/maintenance/2026-12-07/google-inspection.txt",
+          "output/maintenance/2026-12-07/google-inspection.png"
+        ],
+        "limitations": "The current online commit identifies the observation context, not which commit Google last crawled. Whole genedai.me property totals are not subdomain counts."
+      },
+      {
+        "at": "2026-12-07T02:46:59.672Z",
+        "url": "https://prompt.genedai.me/",
+        "sourceCommit": "c5cd47b31899ba438e4d3e049299ddcc981aa58d",
+        "submissionAction": "none",
+        "provider": "Google Search Console",
+        "property": "sc-domain:genedai.me",
+        "kind": "exact_host_search_performance_read_only",
+        "status": "report_read",
+        "performance": {
+          "dateFromDisplayed": "2026-11-28",
+          "dateToDisplayed": "2026-12-04",
+          "dateTimezone": null,
+          "hostRegex": "^https://prompt\\.genedai\\.me/",
+          "clicks": 0,
+          "impressions": 0,
+          "queryRows": 0,
+          "lastUpdateDisplayed": "3 hours ago",
+          "limitations": "Official exact-host filtered report; totals can be partial or delayed. The displayed zero position is not a ranking."
+        },
+        "evidenceLocal": [
+          "output/maintenance/2026-12-07/google-performance.txt",
+          "output/maintenance/2026-12-07/google-performance.png",
+          "output/maintenance/2026-12-07/google-performance-scope.txt"
+        ]
+      },
+      {
+        "at": "2026-12-07T02:46:59.672Z",
+        "url": "https://prompt.genedai.me/",
+        "sourceCommit": "c5cd47b31899ba438e4d3e049299ddcc981aa58d",
+        "submissionAction": "none",
+        "provider": "Bing Webmaster Tools",
+        "property": "https://prompt.genedai.me/",
+        "kind": "provider_access_check",
+        "status": "unknown_property_not_available_in_current_account",
+        "homepageIndexed": null,
+        "siteIndexedPageCount": null,
+        "currentHostSearchPerformance": null,
+        "evidence": "Existing authenticated Bing session. Exact-host search of the website selector returned no matching prompt.genedai.me property; no exact-site report could be read. This does not establish global site removal or zero indexed pages.",
+        "evidenceLocal": [
+          "output/maintenance/2026-12-07/bing-property-access.txt",
+          "output/maintenance/2026-12-07/bing-property-access.png"
+        ]
+      }
+    ],
+    "homepageIndexation": {
+      "google": true,
+      "bing": null
+    },
+    "exactHostIndexedCount": {
+      "google": null,
+      "bing": null
+    },
+    "submissionsPerformed": 0,
+    "evidence": {
+      "output/maintenance/2026-12-07/google-inspection.txt": "99225d9aeae5d4e6330172cf88aefb6fda95d248f0f40818d7ae8d3b1c9624a7",
+      "output/maintenance/2026-12-07/google-inspection.png": "3f37642729fa173021c0bc97b9268e26737b22c706a4399a74d943de9f597e59",
+      "output/maintenance/2026-12-07/google-performance.txt": "be170d35093136500e8064dc2a0f974df7ef4761bd1e28a99c50d2c44318e2b3",
+      "output/maintenance/2026-12-07/google-performance.png": "a11b37bbe9d568096393d917e9bf2343fb0dfab5d1653895f37585b2b3894159",
+      "output/maintenance/2026-12-07/google-performance-scope.txt": "f9a6859875e513d9cf092b7cf486ba0d883e4f24855dea7cc29b31af1dd797a8",
+      "output/maintenance/2026-12-07/bing-property-access.txt": "de67da4d1ab3036a71002992988902cb3fd1c9bd90d17cbe90ef8c0aa3f8b2d1",
+      "output/maintenance/2026-12-07/bing-property-access.png": "042f7f97a5855beea1fce942c27a33f79f928daf9ef91c6004ce34c0829f345c"
+    }
+  },
+  "growth": {
+    "cloudflareComparison": {
+      "at": "2026-12-07T02:47:57.188Z",
+      "timezone": "Asia/Shanghai",
+      "worker": "image-prompt",
+      "rumHostname": "prompt.genedai.me",
+      "weeks": {
+        "prior": {
+          "since": "2026-11-22T16:00:00.000Z",
+          "until": "2026-11-29T16:00:00.000Z"
+        },
+        "recent": {
+          "since": "2026-11-29T16:00:00.000Z",
+          "until": "2026-12-06T16:00:00.000Z"
+        }
+      },
+      "http": 200,
+      "metrics": {
+        "priorRequests": [
+          {
+            "sum": {
+              "errors": 0,
+              "requests": 109141
+            }
+          }
+        ],
+        "priorRum": [
+          {
+            "count": 60,
+            "sum": {
+              "visits": 30
+            }
+          }
+        ],
+        "recentRequests": [
+          {
+            "sum": {
+              "errors": 0,
+              "requests": 20633
+            }
+          }
+        ],
+        "recentRum": [
+          {
+            "count": 159,
+            "sum": {
+              "visits": 94
+            }
+          }
+        ]
+      },
+      "errors": [],
+      "githubActionsEnabled": false
+    },
+    "daily": {
+      "output": "output/metrics/cloudflare-2026-12-06-2026-12-07T02-45-02.593Z.json",
+      "at": "2026-12-07T02:45:02.593Z",
+      "window": {
+        "since": "2026-12-05T16:00:00.000Z",
+        "until": "2026-12-06T16:00:00.000Z",
+        "timezone": "Asia/Shanghai",
+        "description": "Previous complete Beijing calendar day"
+      },
+      "workerName": "image-prompt",
+      "rumHostname": "prompt.genedai.me",
+      "workerInvocations": {
+        "errors": 0,
+        "requests": 2138
+      },
+      "rum": {
+        "state": "recorded_beacons",
+        "groups": [
+          {
+            "count": 12,
+            "sum": {
+              "visits": 8
+            }
+          }
+        ]
+      },
+      "errors": [],
+      "limitations": [
+        "Worker requests include bots, probes, APIs, assets and alternate hosts. They are not PV, UV or organic visitors.",
+        "Empty RUM data does not establish zero visitors.",
+        "Bing/Google actual indexation and search performance require separate provider evidence."
+      ]
+    },
+    "googleExactHostPerformance": {
+      "dateFromDisplayed": "2026-11-28",
+      "dateToDisplayed": "2026-12-04",
+      "dateTimezone": null,
+      "hostRegex": "^https://prompt\\.genedai\\.me/",
+      "clicks": 0,
+      "impressions": 0,
+      "queryRows": 0,
+      "lastUpdateDisplayed": "3 hours ago",
+      "limitations": "Official exact-host filtered report; totals can be partial or delayed. The displayed zero position is not a ranking."
+    },
+    "bingPerformance": null,
+    "limitations": "Worker requests are Worker-wide and include bots and alternate hosts; exact-host RUM counts/summed visits are adaptive provider counters, not human PV/UV or causal growth."
+  },
+  "operations": {
+    "githubActionsEnabled": false,
+    "credentialsOrPermissionsChanged": false,
+    "nextWeeklyRun": "2026-12-14T10:00:00+08:00"
+  },
+  "localEvidenceSha256": {
+    "output/maintenance/2026-12-07/health.json": "55afec61c396510682c54bcafc6634d3e7ae5c309341a7c652e0c6569ec0694d",
+    "output/maintenance/2026-12-07/health-after.json": "96b8e7c0aefd423323ffc04a9ae6f148eddb0e6b2d1589e0966df13223d8c815",
+    "output/maintenance/2026-12-07/npm-audit.json": "ffda8d6dcafab61da1c43175ddd4a370d9365b2fe72a286bbb733ddf04233d0f",
+    "output/maintenance/2026-12-07/npm-audit-after.json": "2ba174dba3d8660de1a3e9a147662992d51b4bc841e9925a8bae9db587d58f6e",
+    "output/maintenance/2026-12-07/dependency-tree.txt": "ff0eab4e06a1cac9df02ecbf8d8c42c9ff10841e8ca3fbc571203072f6d3ae31",
+    "output/maintenance/2026-12-07/ci-build.log": "5ed85647a4e0b8db715e9a2cdbee4adf74cb1ce7b2583a003e5077bd52c8eff0",
+    "output/maintenance/2026-12-07/native-build.json": "3e0162ff58784b2c125488bc7a560aac63d6422b0fc434284a842aa419c8c9f2",
+    "output/maintenance/2026-12-07/security-publication-proof.json": "e502af0d3c5fe6cd8c57803f6266bdf6aaafb70234363875efa75c644f3305b0",
+    "output/maintenance/2026-12-07/verify-live.log": "7db13907ec526c57e454fcceedb0cd7a93527f6a3d8ab4f3765d06cc1aea5382",
+    "output/maintenance/2026-12-07/failed-build.json": "66c9473d2bc9d5306d6bb684b4a8f2cd379c48b5deee4c9b0b508f00a41ab707",
+    "output/maintenance/2026-12-07/failed-build-logs.json": "45843c7327aac2063da29ca3fe1a21470660d144fda76372de3ba214e5635b51",
+    "output/maintenance/2026-12-07/source-sync-summary.json": "8acdb6705780072bb03eefdb99d4aea0db445146ba4de9492968a83ae489b80e",
+    "output/maintenance/2026-12-07/candidate-preparation.log": "b15ce4f8ae79b7df81b3e313243730ce6d5d5a5ad201579db345007d7b64a1d3",
+    "output/maintenance/2026-12-07/catalog-comparison.json": "9b96b26ee95f29d540c001665a3b3e50eaa02fd9e1d534f202c07cf8bc8e4db6",
+    "output/maintenance/2026-12-07/candidate-audit.json": "f8ffc625c38a74700fa3d37c7cd1b633c66bee925f2352e1012ea017b762a9b3",
+    "output/maintenance/2026-12-07/held-candidate.json": "cb7746c8e270f71af6607391c40595c03c7e511c220ff02fd011f25c0386b536",
+    "output/maintenance/2026-12-07/cloudflare-comparison.json": "5566133baa9ae22bb3854b6a78425d66d27f0610dcd35eccb014eec032377c83",
+    "output/maintenance/2026-12-07/cloudflare-daily.log": "58cc946ee048b782c0430498af1c07cab550f3f9390885bbe8e388d5a597c9fa",
+    "output/maintenance/2026-12-07/provider-access.json": "f7099860ffbd048e12695fdc18e7ff09aca290b3fa2196b85b0438fbd88a5931",
+    "output/maintenance/2026-12-07/search-evidence-sha256.json": "4ff5b32e11519147b98235e16642ba15bd17820538d235b9f03e0f89ba8f5589"
+  }
+}
