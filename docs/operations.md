@@ -23,7 +23,7 @@ GitHub stores the source. Repository GitHub Actions is disabled and the old work
 1. Edit source/data and preserve IDs, complete source text and attribution. Seed and verify any new D1/R2 content release first.
 2. Validate locally with `npm run ci:build`. It runs build/output validation, unit/API tests, real local Workers/Static Assets checks and remote dataset readiness. The hosting check itself uses isolated local storage and no production data or credentials.
 3. Push source changes to `main`. Cloudflare uses Node.js 22.23.2 from `.node-version`, runs build command `npm ci && npm run ci:build`, then deploy command `npm run ci:deploy` using an existing Cloudflare-managed build token. `SKIP_DEPENDENCY_INSTALL=1` avoids a separate automatic dependency install before `npm ci`.
-4. The deploy command publishes with Wrangler and runs production checks. `WORKERS_CI_COMMIT_SHA` is embedded in `build-info.json` and compared with the live source commit. A healthy older deployment cannot satisfy the release check. Do not report queued/running builds as published.
+4. The deploy command publishes with Wrangler and runs production checks. The smoke test polls `build-info.json` for up to 45 seconds for the exact `WORKERS_CI_COMMIT_SHA` before checking site content. It checks the commit and catalog release again at the end. Treat an identity mismatch or a timeout as a failed verification.
 5. Check the Cloudflare build log, active Worker version, live `build-info.json` and sitemap independently. Build watch paths include `*` and exclude `docs/*`, `*.md` and `.github/*`; documentation/evidence-only commits do not deploy and may remain ahead of the live source SHA.
 6. Search promotion uses only the 52 approved collection entrances. Do not repeat accepted submissions for an infrastructure-only release. The homepage already has a successful Google `requested` receipt; its daily monitor is now read-only.
 
@@ -42,6 +42,8 @@ The Google domain property `sc-domain:genedai.me` can cover this subdomain if th
 ## Rollback and troubleshooting
 
 Use Cloudflare's deployment history to roll back to a previously validated version, or redeploy the previous Git commit in a separate checkout. Inspect DNS, TLS, custom-domain bindings and live build-info independently. Keep the production host canonical; do not let preview hosts become search duplicates.
+
+Read Workers Builds logs with `cf builds logs get <build-uuid>` using an existing authorized profile. The November 30 failure was an immediate source commit mismatch after Cloudflare had deployed the new Worker. The production check received the previous commit. The December 14 repair added the bounded rollout wait above and verified it through a native build before resuming catalog publication.
 
 Historical collection values are fixed snapshot data. Serving health, CI, deployment, sitemap submission, URL indexing requests, actual indexed pages, ranking and visitor outcomes must be reported separately.
 
