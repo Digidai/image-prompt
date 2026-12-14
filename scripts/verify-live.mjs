@@ -1,7 +1,14 @@
 import assert from 'node:assert/strict';
 import meta from '../src/catalog-meta.json' with {type:'json'};
 import {SEARCH_POLICY,assertSearchSubmissionUrls} from '../src/search-policy.js';
+import {readLiveBuild,waitForLiveBuild} from './live-build.mjs';
 const origin=process.env.SITE_ORIGIN||'https://prompt.genedai.me';
+const expectedCommit=process.env.EXPECTED_COMMIT||process.env.WORKERS_CI_COMMIT_SHA;
+if(expectedCommit){
+ const build=await waitForLiveBuild(origin,expectedCommit);
+ assert.equal(build.contentRelease,meta.releaseId,'Live deployment does not match the intended catalog');
+ console.log('Verified live source commit: '+build.commit);
+}
 const paths=['/','/prompts/','/prompts/page/14/','/categories/','/categories/product/','/categories/opennana/','/categories/opennana/page/2/','/guide/','/sources/','/sources/opennana/','/about/','/agents/','/sitemap.xml','/robots.txt','/llms.txt','/openapi.json','/.well-known/agent.json','/data/site.json','/data/catalog-manifest.json','/build-info.json','/og.png','/en/','/en/guide/','/en/sources/','/en/about/','/en/agents/','/en/categories/','/en/categories/product/','/en/categories/opennana/','/en/prompts/','/en/prompts/page/14/'];
 let count=0;
 for(const path of paths){const r=await fetch(origin+path);assert.equal(r.status,200,path);assert.equal(r.headers.get('x-content-type-options'),'nosniff',path);if(path.endsWith('/')){const html=await r.text();assert(html.includes(`rel="canonical" href="https://prompt.genedai.me${path}"`),path);assert.equal((html.match(/<h1\b/g)||[]).length,1,path);}else await r.body?.cancel();count++;}
@@ -10,9 +17,6 @@ const sitemapUrls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match=>match[1
 assertSearchSubmissionUrls(sitemapUrls,meta.categories);
 const submittedUrls=await(await fetch(origin+'/url-list.json')).json();assertSearchSubmissionUrls(submittedUrls,meta.categories);
 assert.deepEqual(sitemapUrls,submittedUrls);
-const build=await(await fetch(origin+'/build-info.json')).json();assert.equal(build.searchSubmissions.policy,SEARCH_POLICY);assert.equal(build.searchSubmissions.urlCount,sitemapUrls.length);
-const expectedCommit=process.env.EXPECTED_COMMIT||process.env.WORKERS_CI_COMMIT_SHA;
-if(expectedCommit){assert.equal(build.commit,expectedCommit,'Live deployment does not match the intended Git commit');console.log('Verified live source commit: '+build.commit);}
 count+=3;
 const ready=await(await fetch(origin+'/api/v1/releases/'+meta.releaseId)).json();assert.equal(ready.status,'ready');assert.equal(ready.caseCount,meta.total);
 const all=await(await fetch(origin+'/api/v1/prompts?limit=1')).json();assert.equal(all.total,meta.total);assert.equal(all.releaseId,meta.releaseId);
@@ -26,4 +30,9 @@ for(const path of ['/not-a-real-page-123456','/prompts/opennana-18345/','/api/v1
 assert.equal((await fetch(origin+'/api/v1/prompts?limit=101')).status,400);assert.equal((await fetch(origin+'/api/v1/prompts',{method:'POST'})).status,405);
 const redirect=await fetch(origin+'/prompts/'+c.id,{redirect:'manual'});assert.equal(redirect.status,308);
 for(const path of ['/data/catalog.json','/llms-full.txt']){const r=await fetch(origin+path);assert.equal(r.status,200);const reader=r.body.getReader(),first=await reader.read();assert(first.value.length>0);await reader.cancel();}
+const build=await readLiveBuild(origin);assert.equal(build.searchSubmissions.policy,SEARCH_POLICY);assert.equal(build.searchSubmissions.urlCount,sitemapUrls.length);
+if(expectedCommit){
+ assert.equal(build.commit,expectedCommit,'Live deployment changed during verification');
+ assert.equal(build.contentRelease,meta.releaseId,'Live deployment does not match the intended catalog');
+}
 console.log(`Passed ${count+18} live page, full prompt, source scope, Chinese search, pagination, streaming export and security checks on ${origin}. Dataset ${meta.releaseId}, ${meta.total} cases. Search submissions limited to ${sitemapUrls.length} collection entrances.`);
