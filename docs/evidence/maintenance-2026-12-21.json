@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-21T02:06:48.197585+00:00",
+  "status": "monitoring_observation",
+  "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+  "liveBuildInfo": "https://prompt.genedai.me/build-info.json",
+  "health": {
+    "command": "npm run audit:crawl",
+    "status": "healthy",
+    "probes": 12,
+    "failures": 0,
+    "timingWarnings": 0,
+    "evidence": "output/maintenance/2026-12-21/health.json"
+  },
+  "traffic": {
+    "provider": "Cloudflare CLI/API",
+    "hostname": "prompt.genedai.me",
+    "window": {
+      "since": "2026-12-19T16:00:00.000Z",
+      "until": "2026-12-20T16:00:00.000Z",
+      "timezone": "Asia/Shanghai",
+      "description": "Previous complete Beijing calendar day"
+    },
+    "workerRequests": 23858,
+    "workerErrors": 0,
+    "rum": {
+      "state": "recorded_beacons",
+      "groups": [
+        {
+          "count": 2,
+          "sum": {
+            "visits": 2
+          }
+        }
+      ]
+    },
+    "limitations": [
+      "Worker requests include bots, probes, APIs, assets and alternate hosts. They are not PV, UV or organic visitors.",
+      "Empty RUM data does not establish zero visitors.",
+      "Bing/Google actual indexation and search performance require separate provider evidence."
+    ]
+  },
+  "search": {
+    "google": {
+      "url": "https://prompt.genedai.me/",
+      "status": "actual_indexed",
+      "evidence": "Google Search Console URL Inspection displayed URL is on Google and Page is indexed."
+    },
+    "bing": {
+      "url": "https://prompt.genedai.me/",
+      "status": "unknown",
+      "evidence": "Bing Webmaster Tools opened signed-out public page. No authenticated property report was read. No submission was made."
+    }
+  },
+  "dependencyAudit": {
+    "status": "one_moderate_transitive_semver_advisory",
+    "command": "npm audit --json",
+    "advisory": "GHSA-rfgr-cjwv-66j6",
+    "fixAvailable": true
+  },
+  "submissionsPerformed": 0,
+  "sourceReview": {
+    "status": "incomplete_not_published",
+    "command": "npm run source:sync -- --refresh",
+    "manifestCount": 26379,
+    "freeDetailsExpected": 20724,
+    "detailsCompletedBeforeStop": 2600,
+    "failuresObserved": 0,
+    "reason": "Weekly refresh was stopped before complete validation. Previous verified catalog remains active and no source, D1, R2, deployment or publication change was made.",
+    "activeCatalogUnchanged": true
+  }
+}

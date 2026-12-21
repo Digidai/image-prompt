@@ -1410,5 +1410,34 @@
       "output/maintenance/2026-12-14/bing-site-explorer.txt",
       "output/maintenance/2026-12-14/bing-site-explorer.png"
     ]
+  },
+  {
+    "at": "2026-12-21T02:07:09.880984+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "read_only_url_inspection",
+    "status": "actual_indexed",
+    "homepageIndexed": true,
+    "siteIndexedPageCount": null,
+    "evidence": "URL Inspection for the exact homepage displayed URL is on Google and Page is indexed. Domain-property overview counts were not used because they cannot be scoped to prompt.genedai.me.",
+    "evidenceLocal": []
+  },
+  {
+    "at": "2026-12-21T02:07:09.880984+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+    "submissionAction": "none",
+    "provider": "Bing Webmaster Tools",
+    "property": "https://prompt.genedai.me/",
+    "kind": "provider_access_check",
+    "status": "unknown_signed_out",
+    "homepageIndexed": null,
+    "siteIndexedPageCount": null,
+    "currentHostSearchPerformance": null,
+    "evidence": "Bing Webmaster Tools opened the public signed-out page. No authenticated property report was read and no indexing action was performed.",
+    "evidenceLocal": []
   }
 ]

@@ -1,6 +1,6 @@
 # Evidence-backed maintenance backlog
 
-Updated 2026-12-14. The release check repair and the catalog refresh are verified. Next weekly review: December 21, 10:00 Beijing time.
+Updated 2026-12-21. The release check repair and the catalog refresh remain verified. Next weekly review: December 28, 10:00 Beijing time.
 
 | Priority | Observation | Next action / completion evidence |
 | --- | --- | --- |
@@ -22,3 +22,4 @@ Updated 2026-12-14. The release check repair and the catalog refresh are verifie
 | Done | Dependabot could not resolve the pinned build tool's vulnerable `undici` transitive dependency. | Exact `undici` 7.30.1 override; the October 26 and November 2 audits reported zero vulnerabilities, real hosting checks pass, and GitHub alert 3 is fixed at 2026-10-25T03:31:28Z. Security alerts remain enabled; next routine dependency review is weekly. |
 | P2 / measured baseline | Fixed Beijing weeks show 120 and 51 exact-host browser visits. | Keep these adaptive visit estimates distinct from Worker requests and unique humans. |
 | P2 / sparse search data | Google’s host-filtered Web report for December 5–11 displays zero clicks and impressions. Bing report access is blocked. | Continue read-only checks. Current reports do not support a search-led site change. |
+| P2 / current traffic | The complete December 20 Beijing day recorded 23,858 Worker requests, zero script errors, exact-host RUM count 2 and summed visits 2. | Treat request volume as mixed bot, probe, API and asset activity. Human PV/UV and organic traffic remain unknown. Keep the observation in `docs/evidence/maintenance-2026-12-21.json`. |
