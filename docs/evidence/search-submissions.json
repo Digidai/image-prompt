@@ -1493,5 +1493,53 @@
     "siteIndexedPageCount": null,
     "currentHostSearchPerformance": null,
     "evidence": "The existing Google sign-in opened Bing Webmaster Tools. The exact site was shown in the selector. Search Performance, URL Inspection and Site Explorer Indexed URLs each displayed User is unauthorized to access the site."
+  },
+  {
+    "at": "2026-12-28T03:26:44.665621+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "c6425ac36993cf2edd808d3e8db35b717693fcd8",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "submitted_sitemap_coverage_read_only",
+    "status": "report_read",
+    "sitemap": "https://prompt.genedai.me/sitemap.xml",
+    "coverage": {
+      "reportLastUpdated": "2026-12-25",
+      "indexed": 2,
+      "discoveredCurrentlyNotIndexed": 50,
+      "indexedPages": [
+        {
+          "url": "https://prompt.genedai.me/",
+          "lastCrawled": "2026-12-15"
+        },
+        {
+          "url": "https://prompt.genedai.me/en/",
+          "lastCrawled": "2026-12-21"
+        }
+      ]
+    }
+  },
+  {
+    "at": "2026-12-28T03:26:44.665621+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "c6425ac36993cf2edd808d3e8db35b717693fcd8",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "exact_host_search_performance_read_only",
+    "status": "report_read",
+    "performance": {
+      "type": "Web",
+      "dateRange": [
+        "2026-09-27",
+        "2026-12-26"
+      ],
+      "pageRegex": "^https://prompt\\.genedai\\.me/",
+      "impressions": 8,
+      "clicks": 0,
+      "queryRows": 0,
+      "filteringLimits": "Exact host filter. Search Console can omit sparse query rows and data can lag."
+    }
   }
 ]

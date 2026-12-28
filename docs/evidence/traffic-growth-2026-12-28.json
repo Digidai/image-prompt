@@ -1,0 +1,169 @@
+{
+  "at": "2026-12-28T03:26:44.665621+00:00",
+  "hostname": "prompt.genedai.me",
+  "window": {
+    "fromInclusive": "2026-12-20T16:00:00Z",
+    "untilExclusive": "2026-12-27T16:00:00Z",
+    "timezone": "Asia/Shanghai"
+  },
+  "worker": {
+    "errors": 0,
+    "requests": 61535
+  },
+  "hostnameEdge": {
+    "scope": "Adaptive HTTP analytics filtered to prompt.genedai.me. Request-source, user-agent and path breakdowns are aggregate samples on different groupings, not request-level joins to the Worker total.",
+    "allRequestSources": 72825,
+    "externalClientRequests": 61898,
+    "sources": {
+      "eyeball": 61898,
+      "earlyHintsCache": 8178,
+      "edgeWorkerCacheAPI": 2737,
+      "edgeWorkerFetch": 9,
+      "inBrowserChallenge": 3
+    },
+    "verifiedCategories": {
+      "AI Crawler": 36016,
+      "unclassified": 10142,
+      "Page Preview": 9610,
+      "Search Engine Optimization": 3961,
+      "Search Engine Crawler": 2061,
+      "AI Assistant": 135
+    },
+    "verifiedCategoryTotal": 51783,
+    "categoryDenominator": 61925,
+    "agentsByLabel": {
+      "ClaudeBot": 33437,
+      "meta-webindexer": 9523,
+      "SemrushBot": 3961,
+      "Googlebot": 7,
+      "Bingbot": 45
+    },
+    "claudeByPath": {
+      "api": 9414,
+      "chineseDetailPrefix": 11683,
+      "englishDetailPrefix": 11740
+    },
+    "requestPathAreas": {
+      "api": 13608,
+      "assets": 3600,
+      "detailChinese": 20626,
+      "detailEnglish": 18175,
+      "listPagination": 1360,
+      "listing": 1316
+    },
+    "pathScope": "Detail totals cover the two prompt prefixes excluding list roots and pagination. They also include alternate detail representations such as Markdown.",
+    "internal504": {
+      "earlyHintsCache": 8186,
+      "edgeWorkerCacheAPI": 1358
+    },
+    "external504Rows": 0,
+    "historicalWorkerObservability": "Existing credentials returned HTTP 403 code 10104. The aggregate edge dataset provided the request breakdown."
+  },
+  "browser": {
+    "visits": 54,
+    "referrerVisits": {
+      "unreported": 51,
+      "chatgpt.com": 1,
+      "www.doubao.com": 1,
+      "www.bing.com": 1
+    },
+    "humanUniqueVisitors": null
+  },
+  "google": {
+    "observedAt": "2026-12-28",
+    "property": "sc-domain:genedai.me",
+    "sitemap": "https://prompt.genedai.me/sitemap.xml",
+    "sitemapCoverage": {
+      "reportLastUpdated": "2026-12-25",
+      "indexed": 2,
+      "discoveredCurrentlyNotIndexed": 50,
+      "indexedPages": [
+        {
+          "url": "https://prompt.genedai.me/",
+          "lastCrawled": "2026-12-15"
+        },
+        {
+          "url": "https://prompt.genedai.me/en/",
+          "lastCrawled": "2026-12-21"
+        }
+      ]
+    },
+    "searchPerformance": {
+      "type": "Web",
+      "dateRange": [
+        "2026-09-27",
+        "2026-12-26"
+      ],
+      "pageRegex": "^https://prompt\\.genedai\\.me/",
+      "impressions": 8,
+      "clicks": 0,
+      "queryRows": 0,
+      "filteringLimits": "Exact host filter. Search Console can omit sparse query rows and data can lag."
+    },
+    "submissionsPerformed": 0
+  },
+  "bing": "Existing Bing Webmaster Tools reports for the hostname were unauthorized in the December 28 maintenance review.",
+  "listingChanges": {
+    "beforeEnglishDescriptions": {
+      "listingPages": 26,
+      "distinctDescriptions": 1
+    },
+    "afterTitles": 52,
+    "afterDescriptions": 52,
+    "navigation": "Visible crawlable links from the two homepages and the four primary directory entrances to approved list routes.",
+    "sitemapByteIdentical": true,
+    "canonicalsAndHreflangPreserved": true,
+    "sitemapSha256": "c76d5733942b3848a4986f32418c1790c5129da1d8b6e08acfd728be58cf68b6",
+    "localTests": 34,
+    "localHostingChecks": 20,
+    "liveSmokeChecks": 52,
+    "liveListingChecks": 52,
+    "crawlProbes": 12,
+    "searchOutcome": "Baseline before rollout. Recrawl, index coverage, rankings and traffic impact require subsequent measurement."
+  },
+  "publication": {
+    "nativeBuild": {
+      "id": 161472423041,
+      "head_sha": "6e7810212f0f9b82271b6d0b3b0b1ff142403fd5",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/bf40e28c-f67a-4ec0-a0f1-552c56b41504",
+      "started_at": "2026-12-28T03:24:00Z",
+      "completed_at": "2026-12-28T03:25:11Z"
+    },
+    "liveBuild": {
+      "project": "image-prompt",
+      "commit": "6e7810212f0f9b82271b6d0b3b0b1ff142403fd5",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-12-28",
+      "contentUpdatedAt": "2026-12-28",
+      "catalogSnapshotDate": "2026-12-28",
+      "cases": 20625,
+      "originalCases": 474,
+      "opennanaCases": 20151,
+      "contentRelease": "36e394bcdf30a4ea",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "activeDeployment": {
+      "id": "e76e8269-5105-4a4d-9317-cca85d08df5b",
+      "created_on": "2026-12-28T03:24:53.544396Z",
+      "versions": [
+        {
+          "version_id": "6565695f-27c5-4780-a361-7af96a39df76",
+          "percentage": 100
+        }
+      ]
+    },
+    "rollbackVersion": "08f974c0-0e19-4c40-895b-00bf15fd0595"
+  },
+  "searchSubmissionsPerformed": 0
+}
