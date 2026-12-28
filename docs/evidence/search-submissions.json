@@ -1439,5 +1439,59 @@
     "currentHostSearchPerformance": null,
     "evidence": "Bing Webmaster Tools opened the public signed-out page. No authenticated property report was read and no indexing action was performed.",
     "evidenceLocal": []
+  },
+  {
+    "at": "2026-12-28T02:29:26.342018+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "actual_indexation_read_only",
+    "status": "indexed",
+    "homepageIndexed": true,
+    "lastCrawlDisplayed": "Dec 15, 2026, 9:56:31 AM",
+    "lastCrawlTimezone": null,
+    "crawlAllowed": true,
+    "indexingAllowed": true,
+    "pageFetch": "Successful",
+    "userCanonical": "https://prompt.genedai.me/",
+    "sitemapDiscoveryDisplay": "https://prompt.genedai.me/sitemap.xml",
+    "siteIndexedPageCount": null,
+    "evidence": "URL Inspection displayed URL is on Google and Page is indexed. Host-wide index count is unavailable in this domain property."
+  },
+  {
+    "at": "2026-12-28T02:29:26.342018+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "exact_host_search_performance_read_only",
+    "status": "report_read",
+    "performance": {
+      "from": "2026-12-20",
+      "through": "2026-12-26",
+      "timezone": null,
+      "clicks": 0,
+      "impressions": 1,
+      "queryRows": 0,
+      "regex": "^https://prompt\\.genedai\\.me/",
+      "limitations": "Host-filtered Web report. Filtered totals may be partial or delayed."
+    }
+  },
+  {
+    "at": "2026-12-28T02:29:26.342018+00:00",
+    "url": "https://prompt.genedai.me/",
+    "sourceCommit": "470c534b8e1fefc551f6f93b9d613af77faf29ab",
+    "submissionAction": "none",
+    "provider": "Bing Webmaster Tools",
+    "property": "https://prompt.genedai.me/",
+    "kind": "provider_access_check",
+    "status": "unknown_site_report_unauthorized",
+    "homepageIndexed": null,
+    "siteIndexedPageCount": null,
+    "currentHostSearchPerformance": null,
+    "evidence": "The existing Google sign-in opened Bing Webmaster Tools. The exact site was shown in the selector. Search Performance, URL Inspection and Site Explorer Indexed URLs each displayed User is unauthorized to access the site."
   }
 ]

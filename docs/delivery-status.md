@@ -2,6 +2,18 @@
 
 Launch date: **2026-10-20, Asia/Shanghai**. Public site: **https://prompt.genedai.me/**. Public repository: **https://github.com/Digidai/image-prompt**.
 
+## Weekly maintenance — catalog and build dependency, 2026-12-28
+
+Cloudflare Workers Builds published 414 additional free image prompts with public original-post citations. The live catalog has 20,625 cases from release `36e394bcdf30a4ea` on commit `c6425ac36993cf2edd808d3e8db35b717693fcd8`. The full source review fetched 20,897 free detail records, excluded 5,697 paid entries, reconciled 709 duplicates and excluded 37 entries without eligible citations. The comparison preserved existing IDs, prompt text and translations, attribution, rights, curated order and citations. [Cloudflare build](https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/f7006b4e-1310-48cf-9f21-ee100cb99b66)
+
+All 54 versioned R2 content objects matched their expected size and checksum. D1 readiness confirmed 20,625 catalog and full-text search rows. All 20,211 previous search texts matched. The previous Worker and dataset `7c180b9cd8014c27` are available for rollback. Local validation passed 34 tests and 20 hosting checks. Production passed 52 independent checks, 33 targeted bilingual HTML, Markdown and API checks, both full decoded export hashes and all 12 crawl probes. The sitemap has 52 bilingual list entrances. GitHub Actions is disabled. [Maintenance evidence](evidence/maintenance-2026-12-28.json)
+
+The `semver` 7.8.6 pin resolved the moderate advisory in the build toolchain. The audit reported zero findings after the update. The pin passed the production checks on commit `4c40a4df24fb20ccde2ed47e5c47a43d1e0cfd6d` and is included in the catalog build. [GitHub advisory](https://github.com/advisories/GHSA-rfgr-cjwv-66j6)
+
+Google URL Inspection confirmed the exact homepage is indexed and displayed a last crawl of December 15, 2026 at 9:56:31 AM, with no timezone shown. The host-filtered Web report for December 20–26 recorded one impression and zero clicks. Bing signed in and showed the exact site, but its URL Inspection, Site Explorer and Search Performance reports returned an authorization error. Bing indexation and search performance remain unknown. No search submission was made. [Search evidence](evidence/search-submissions.json)
+
+Cloudflare recorded 54 exact-host RUM visits and 61,535 Worker requests over the complete Beijing week of December 21–27. The preceding matched week recorded 76,199 Worker requests. Browser analytics use adaptive estimates, and the Worker metric covers machine, API, resource and alternate-host requests. Human PV, unique visitors and organic acquisition remain unknown. [Traffic evidence](evidence/maintenance-2026-12-28.json)
+
 ## Weekly maintenance — catalog publication resumed, 2026-12-14
 
 Cloudflare’s November 30 build logs were recovered with the existing Cloudflare CLI profile. The deploy command finished and the verification step read the old Git commit from production about four seconds later. This immediate identity mismatch made the build fail. The precise source of the stale response remains unknown. Verification now waits up to 45 seconds for the exact intended Git commit before running the smoke checks and checks the commit again at the end. Two regression tests cover a stale response that clears and a commit that never changes. Cloudflare published the repair on commit `646808ff7ed0099c4025e2152791e1e02e975d67`, and independent checks confirmed it.
