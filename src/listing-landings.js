@@ -1,5 +1,6 @@
 import {localePath, stripLocale} from './i18n.js';
 import {categoryEnglish} from './locale-dictionary.js';
+import {englishListingGuidance} from './listing-category-guidance.js';
 
 const escapeHtml = value => String(value).replace(/[&<>"]/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;'}[char]));
 
@@ -20,7 +21,7 @@ const englishCategoryHeadings = {
   editing: 'AI Photo Editing & Restoration Prompts',
 };
 
-function listingCopy(path, english, catalog) {
+function listingCopy(path, english, catalog, category) {
   const total = catalog.total.toLocaleString('en-US');
   if (path === '/') return english ? {
     heading: 'Free AI Image Prompt Library',
@@ -43,7 +44,6 @@ function listingCopy(path, english, catalog) {
     heading: '按场景浏览 AI 生图提示词',
     description: '按人像、产品摄影、插画、海报、室内设计等场景找提示词。各分类保留来源示例、完整提示词和出处。',
   };
-  const category = catalog.categories.find(({id}) => path === `/categories/${id}/`);
   if (!category) return null;
   const count = category.count.toLocaleString('en-US');
   if (category.id === 'opennana') return english ? {
@@ -66,7 +66,8 @@ function listingCopy(path, english, catalog) {
 export function enhanceListingLanding(html, pathname, locale, catalog) {
   const path = stripLocale(pathname);
   const english = locale === 'en';
-  const copy = listingCopy(path, english, catalog);
+  const category = catalog.categories.find(({id}) => path === `/categories/${id}/`);
+  const copy = listingCopy(path, english, catalog, category);
   if (!copy) return html;
 
   const title = escapeHtml(`${copy.heading} · Image Prompt`);
@@ -84,6 +85,13 @@ export function enhanceListingLanding(html, pathname, locale, catalog) {
       schema.description = copy.description;
       return `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>`;
     });
+
+  const guidance = english && category ? englishListingGuidance[category.id] : null;
+  if (guidance) {
+    const [structure, tip] = guidance;
+    page = page.replace(/(<div class="note-box"><strong>[^<]+<\/strong>)<p>[^<]*<\/p><p>[^<]*<\/p>/,
+      (_, label) => `${label}<p>${escapeHtml(structure)}</p><p>${escapeHtml(tip)}</p>`);
+  }
 
   if (path === '/' || path === '/prompts/' || path === '/categories/opennana/') {
     const links = topicLinks.filter(([target]) => target !== path).map(([target, zh, en]) => {
