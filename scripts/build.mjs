@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import {localizeHtml} from '../src/i18n.js';
 import {englishPage} from '../src/english-pages.js';
 import {SEARCH_POLICY,searchSubmissionUrls} from '../src/search-policy.js';
+import {enhanceListingLanding} from '../src/listing-landings.js';
 
 const root=path.resolve(import.meta.dirname,'..'), out=path.join(root,'dist');
 const {data:combined,original,extra,meta,expansion}=await import('./catalog-data.mjs');
@@ -52,7 +53,7 @@ let template=await fs.readFile(path.join(root,'src/gallery.template.html'),'utf8
 const guideStart=template.indexOf('<section id="screen-guide"'),sourcesStart=template.indexOf('<section id="screen-sources"'),mainEnd=template.indexOf('</main>');
 const guide=fillGuide(template.slice(guideStart,sourcesStart)).replace('document-screen hidden','document-screen').replace('id="screen-guide"','id="main-content"');
 const sources=fillSources(template.slice(sourcesStart,mainEnd)).replace('document-screen hidden','document-screen').replace('id="screen-sources"','id="main-content"');
-template=template.replace('<strong id="statCases">474</strong>',`<strong id="statCases">${total.toLocaleString('en-US')}</strong>`).replace('<div class="hero-actions">',`<p><a class="text-link" href="/?category=opennana#catalog">新增 ${extra.length.toLocaleString('en-US')} 条 OpenNana 免费公开来源 Prompt ↗</a></p><div class="hero-actions">`);
+template=template.replace('<strong id="statCases">474</strong>',`<strong id="statCases">${total.toLocaleString('en-US')}</strong>`);
 template=template.replace('<main>','<main id="main-content">').replace('<div class="cards" id="cards"></div>',`<div class="cards static-cards" id="cards">${data.cases.slice(0,36).map(card).join('')}</div>`);
 template=template.replace('<nav class="category-list" id="categoryList" aria-label="按类别浏览"></nav>',`<nav class="category-list" id="categoryList" aria-label="按类别浏览"><a class="cat-btn" href="/prompts/">全部 ${total} 个案例</a>${data.categories.map(c=>`<a class="cat-btn" href="/categories/${c.id}/">${esc(c.label)}</a>`).join('')}</nav>`);
 template=template.replace('<div class="hero-art" id="heroArt" aria-label="精选效果图"><span class="hero-stamp">ACTUAL EXAMPLES · TRACEABLE SOURCES</span></div>',`<div class="hero-art" id="heroArt" aria-label="精选效果图">${data.heroIds.map(id=>data.cases.find(c=>c.id===id)).filter(Boolean).map((c,i)=>`<a class="hero-tile" href="${promptUrl(c)}"><img src="${c.preview}" alt="${esc(c.titleZh)}" width="${c.previewWidth}" height="${c.previewHeight}" ${i===1?'fetchpriority="high"':''}><span class="hero-caption">${esc(c.titleZh)}</span></a>`).join('')}<span class="hero-stamp">ACTUAL EXAMPLES · TRACEABLE SOURCES</span></div>`);
@@ -97,15 +98,24 @@ const chineseStatic=[...urls];
 for(const pathname of chineseStatic){let html=await fs.readFile(path.join(out,pathname,'index.html'),'utf8');const english=englishPage(pathname,combined,meta);if(pathname==='/')html=html.replace(/<section id="screen-guide"[\s\S]*?<\/main>/,'<section id="screen-guide" class="hidden"><div id="modelGuide"></div><div id="categoryGuide"></div></section><section id="screen-sources" class="hidden"><div id="sourceCards"></div><div id="selectionNote"></div><div id="referenceLinks"></div></section></main>');if(english)html=html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,`<main class="static-shell" id="main-content">${english}</main>`);else if(/^\/prompts\/(?!page\/)[^/]+\/$/.test(pathname))html=html.replace(/<p class="lead">[\s\S]*?<\/p>/,'<p class="lead">Read the complete source prompt and attribution. Source titles and prompt text retain their original language.</p>');const en='/en'+pathname;await write(en.slice(1)+'index.html',localizeHtml(html,'en',pathname,{localeJS}));urls.push(en);}
 // These snapshot-fixed first pages do not need D1/R2 reads on a cold visit.
 // Use the runtime renderer so visible cards, totals and locales stay consistent.
-const {renderDirectory}=await import('../src/render-catalog.js');
+const {renderDirectoryPage}=await import('../src/render-catalog.js');
 for(const [pathname,category] of [['/prompts/',null],['/categories/opennana/','opennana']]){
  const entries=category?allCases.filter(c=>c.category===category):allCases;
  const result={total:entries.length,limit:36,offset:0,data:entries.slice(0,36).map(c=>({...c,preview:new URL(c.preview,origin).href}))};
- const html=renderDirectory(result,pathname,category,{css,detailJS,localeJS});
  for(const [prefix,locale] of [['','zh'],['/en','en']]){
-  const address=prefix+pathname;await write(address.slice(1)+'index.html',localizeHtml(html,locale,pathname,{css,detailJS,localeJS}));
+  const address=prefix+pathname;await write(address.slice(1)+'index.html',renderDirectoryPage(result,pathname,category,{css,detailJS,localeJS},locale));
   if(!urls.includes(address))urls.push(address);
  }
+}
+// The two directory entrances above use this same enhancement in their Worker fallback.
+for (const address of searchSubmissionUrls(data.categories)) {
+ const pathname = new URL(address).pathname;
+ const locale = pathname.startsWith('/en/') ? 'en' : 'zh';
+ const base = locale === 'en' ? pathname.slice(3) : pathname;
+ if (base === '/prompts/' || base === '/categories/opennana/') continue;
+ const filename = pathname.slice(1) + 'index.html';
+ const html = await fs.readFile(path.join(out,filename),'utf8');
+ await write(filename,enhanceListingLanding(html,pathname,locale,meta));
 }
 await write('static-url-list.json',JSON.stringify(urls.map(url)));
 for(const c of extra)urls.push(promptUrl(c));
