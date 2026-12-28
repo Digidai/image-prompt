@@ -1541,5 +1541,80 @@
       "queryRows": 0,
       "filteringLimits": "Exact host filter. Search Console can omit sparse query rows and data can lag."
     }
+  },
+  {
+    "at": "2026-12-28T03:40:58.836611+00:00",
+    "url": "https://prompt.genedai.me/sitemap.xml",
+    "sourceCommit": "6e7810212f0f9b82271b6d0b3b0b1ff142403fd5",
+    "submissionAction": "none",
+    "provider": "Google Search Console",
+    "property": "sc-domain:genedai.me",
+    "kind": "sitemap_crawl_and_live_indexability_diagnostics",
+    "status": "discovered_without_crawl_date",
+    "coverage": {
+      "indexed": 2,
+      "discoveredCurrentlyNotIndexed": 50,
+      "lastCrawlNotAvailable": 50
+    },
+    "reportLastUpdated": "2026-12-25",
+    "indexableLiveSamples": [
+      {
+        "url": "https://prompt.genedai.me/prompts/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/prompts/"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/product/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/en/categories/product/"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/opennana/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/en/categories/opennana/"
+      }
+    ],
+    "hostCrawlStats": {
+      "hostname": "prompt.genedai.me",
+      "reportedPeriodDays": 90,
+      "totalCrawlRequests": 190,
+      "averageResponseTimeMs": 95,
+      "hostStatus": "Host had no problems in the last 90 days",
+      "robotsFetch": "Acceptable fail rate",
+      "dnsResolution": "Acceptable fail rate",
+      "serverConnectivity": "Acceptable fail rate",
+      "breakdownByPurposePct": {
+        "refresh": 99,
+        "discovery": 1
+      },
+      "discoveryExamples": [
+        "https://prompt.genedai.me/assets/images/meigen-2032908105994961090-4a43509f6d54.webp",
+        "https://prompt.genedai.me/en/"
+      ],
+      "breakdownByResponsePct": {
+        "200": 97,
+        "404": 3
+      },
+      "all404ExampleUrls": [
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico"
+      ]
+    },
+    "evidence": "docs/evidence/listing-index-review-2026-12-28.json"
   }
 ]

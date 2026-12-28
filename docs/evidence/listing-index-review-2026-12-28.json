@@ -1,0 +1,336 @@
+{
+  "at": "2026-12-28T03:40:58.836611+00:00",
+  "hostname": "prompt.genedai.me",
+  "scope": "52 bilingual listing entrances",
+  "searchConsole": {
+    "at": "2026-12-28T03:32:23.863463+00:00",
+    "property": "sc-domain:genedai.me",
+    "sitemap": "https://prompt.genedai.me/sitemap.xml",
+    "coverageLastUpdated": "2026-12-25",
+    "coverage": {
+      "indexed": 2,
+      "discoveredCurrentlyNotIndexed": 50,
+      "lastCrawlNotAvailable": 50
+    },
+    "storedSamples": [
+      {
+        "url": "https://prompt.genedai.me/prompts/",
+        "indexStatus": "discovered_currently_not_indexed",
+        "lastCrawl": null,
+        "referringPageDisplayed": "None detected"
+      },
+      {
+        "url": "https://prompt.genedai.me/categories/",
+        "indexStatus": "discovered_currently_not_indexed",
+        "lastCrawl": null,
+        "referringPageDisplayed": "None detected"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/product/",
+        "indexStatus": "discovered_currently_not_indexed",
+        "lastCrawl": null,
+        "referringPageDisplayed": "None detected"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/opennana/",
+        "indexStatus": "discovered_currently_not_indexed",
+        "lastCrawl": null,
+        "referringPageDisplayed": "None detected"
+      }
+    ],
+    "liveSamples": [
+      {
+        "url": "https://prompt.genedai.me/prompts/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/prompts/"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/product/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/en/categories/product/"
+      },
+      {
+        "url": "https://prompt.genedai.me/en/categories/opennana/",
+        "agent": "Google Inspection Tool smartphone",
+        "pageFetch": "Successful",
+        "crawlAllowed": true,
+        "indexingAllowed": true,
+        "pageCanBeIndexed": true,
+        "userDeclaredCanonical": "https://prompt.genedai.me/en/categories/opennana/"
+      }
+    ],
+    "crawlStats": {
+      "hostname": "prompt.genedai.me",
+      "reportedPeriodDays": 90,
+      "totalCrawlRequests": 190,
+      "averageResponseTimeMs": 95,
+      "hostStatus": "Host had no problems in the last 90 days",
+      "robotsFetch": "Acceptable fail rate",
+      "dnsResolution": "Acceptable fail rate",
+      "serverConnectivity": "Acceptable fail rate",
+      "breakdownByPurposePct": {
+        "refresh": 99,
+        "discovery": 1
+      },
+      "discoveryExamples": [
+        "https://prompt.genedai.me/assets/images/meigen-2032908105994961090-4a43509f6d54.webp",
+        "https://prompt.genedai.me/en/"
+      ],
+      "breakdownByResponsePct": {
+        "200": 97,
+        "404": 3
+      },
+      "all404ExampleUrls": [
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico",
+        "https://prompt.genedai.me/favicon.ico"
+      ]
+    },
+    "submissionsPerformed": 0
+  },
+  "verifiedGooglebotEdge": {
+    "at": "2026-12-28T03:29:13.081Z",
+    "host": "prompt.genedai.me",
+    "scope": "Cloudflare verified Search Engine Crawler category and Googlebot user-agent. Counts are adaptive estimates. The approved listing paths are filtered exactly.",
+    "windows": [
+      {
+        "start": "2026-11-29T16:00:00.000Z",
+        "end": "2026-12-06T16:00:00.000Z",
+        "http": 200,
+        "data": {
+          "all": [
+            {
+              "count": 30
+            }
+          ],
+          "allStatus": [
+            {
+              "count": 30,
+              "dimensions": {
+                "edgeResponseStatus": 200
+              }
+            }
+          ],
+          "listingGrabs": [
+            {
+              "count": 10,
+              "dimensions": {
+                "clientRequestPath": "/",
+                "edgeResponseStatus": 200
+              }
+            }
+          ]
+        },
+        "errors": []
+      },
+      {
+        "start": "2026-12-06T16:00:00.000Z",
+        "end": "2026-12-13T16:00:00.000Z",
+        "http": 200,
+        "data": {
+          "all": [],
+          "allStatus": [],
+          "listingGrabs": []
+        },
+        "errors": []
+      },
+      {
+        "start": "2026-12-13T16:00:00.000Z",
+        "end": "2026-12-20T16:00:00.000Z",
+        "http": 200,
+        "data": {
+          "all": [
+            {
+              "count": 27
+            }
+          ],
+          "allStatus": [
+            {
+              "count": 26,
+              "dimensions": {
+                "edgeResponseStatus": 200
+              }
+            },
+            {
+              "count": 1,
+              "dimensions": {
+                "edgeResponseStatus": 404
+              }
+            }
+          ],
+          "listingGrabs": [
+            {
+              "count": 3,
+              "dimensions": {
+                "clientRequestPath": "/",
+                "edgeResponseStatus": 200
+              }
+            }
+          ]
+        },
+        "errors": []
+      },
+      {
+        "start": "2026-12-20T16:00:00.000Z",
+        "end": "2026-12-27T16:00:00.000Z",
+        "http": 200,
+        "data": {
+          "all": [
+            {
+              "count": 7
+            }
+          ],
+          "allStatus": [
+            {
+              "count": 7,
+              "dimensions": {
+                "edgeResponseStatus": 200
+              }
+            }
+          ],
+          "listingGrabs": [
+            {
+              "count": 1,
+              "dimensions": {
+                "clientRequestPath": "/en/",
+                "edgeResponseStatus": 200
+              }
+            }
+          ]
+        },
+        "errors": []
+      }
+    ]
+  },
+  "before": {
+    "checked": 52,
+    "httpGetChecks": 104,
+    "englishTopicFormulas": 22,
+    "distinctEnglishTopicFormulas": 1,
+    "englishCategoryIndexCards": 23,
+    "repeatedEnglishCategoryNames": 22,
+    "sitemapSha256": "c76d5733942b3848a4986f32418c1790c5129da1d8b6e08acfd728be58cf68b6",
+    "botTestingLimitation": "Crawler user-agent comparison is synthetic. Google Search Console native live inspections and verified Googlebot telemetry are recorded separately."
+  },
+  "after": {
+    "checked": 52,
+    "httpGetChecks": 104,
+    "englishTopicFormulas": 22,
+    "distinctEnglishTopicFormulas": 22,
+    "englishCategoryIndexCards": 23,
+    "repeatedEnglishCategoryNames": 0,
+    "sitemapSha256": "c76d5733942b3848a4986f32418c1790c5129da1d8b6e08acfd728be58cf68b6",
+    "botTestingLimitation": "Crawler user-agent comparison is synthetic. Google Search Console native live inspections and verified Googlebot telemetry are recorded separately."
+  },
+  "releaseScope": {
+    "htmlDocumentsCompared": 1039,
+    "changedListingPaths": [
+      "categories/index.html",
+      "en/categories/architecture/index.html",
+      "en/categories/art/index.html",
+      "en/categories/brand/index.html",
+      "en/categories/character/index.html",
+      "en/categories/cinematic/index.html",
+      "en/categories/editing/index.html",
+      "en/categories/fashion/index.html",
+      "en/categories/food/index.html",
+      "en/categories/icon/index.html",
+      "en/categories/index.html",
+      "en/categories/infographic/index.html",
+      "en/categories/material/index.html",
+      "en/categories/miniature/index.html",
+      "en/categories/nature/index.html",
+      "en/categories/pixel/index.html",
+      "en/categories/portrait/index.html",
+      "en/categories/poster/index.html",
+      "en/categories/product/index.html",
+      "en/categories/social/index.html",
+      "en/categories/storyboard/index.html",
+      "en/categories/surreal/index.html",
+      "en/categories/toy/index.html",
+      "en/categories/typography/index.html"
+    ],
+    "unchangedHtmlDocuments": 1015,
+    "distinctEnglishTopicFormulas": 22,
+    "sitemapByteIdentical": true,
+    "sitemapSha256": "c76d5733942b3848a4986f32418c1790c5129da1d8b6e08acfd728be58cf68b6"
+  },
+  "publication": {
+    "nativeBuild": {
+      "id": 161478313440,
+      "head_sha": "bbcd13ce28165bf31e2e60a806c87acf115272c7",
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/bfe1cecd-5e96-4aa4-893b-4903f25cc6a7",
+      "started_at": "2026-12-28T03:38:57Z",
+      "completed_at": "2026-12-28T03:39:56Z"
+    },
+    "liveBuild": {
+      "project": "image-prompt",
+      "commit": "bbcd13ce28165bf31e2e60a806c87acf115272c7",
+      "sourceSha256": "1d21d434c78ad730b9b7fb9a52c8d87ab19db7dc60fb76989ed1b7498397196b",
+      "snapshotDate": "2026-12-28",
+      "contentUpdatedAt": "2026-12-28",
+      "catalogSnapshotDate": "2026-12-28",
+      "cases": 20625,
+      "originalCases": 474,
+      "opennanaCases": 20151,
+      "contentRelease": "36e394bcdf30a4ea",
+      "categories": 23,
+      "canonicalOrigin": "https://prompt.genedai.me",
+      "interfaceLanguages": [
+        "zh-CN",
+        "en"
+      ],
+      "searchSubmissions": {
+        "policy": "listing-landings-v1",
+        "urlCount": 52
+      }
+    },
+    "activeDeployment": {
+      "id": "1f8f647c-6ff8-43fe-8c50-9dafeed1ec00",
+      "created_on": "2026-12-28T03:39:41.93506Z",
+      "versions": [
+        {
+          "version_id": "de970b7e-fb5c-4876-9c1a-89a6f8110cf1",
+          "percentage": 100
+        }
+      ]
+    },
+    "rollbackVersion": "6565695f-27c5-4780-a361-7af96a39df76",
+    "rollbackCommit": "6e7810212f0f9b82271b6d0b3b0b1ff142403fd5"
+  },
+  "validation": {
+    "localTests": 36,
+    "localHostingChecks": 20,
+    "independentLiveChecks": 52,
+    "crawlProbes": 12
+  },
+  "interpretation": "Stored index evidence reports that 50 sitemap URLs had no last-crawl date. Successful smartphone live tests are fetch and indexability checks. Google has not disclosed a URL-specific crawl scheduling reason. Host health and edge measurements did not demonstrate a site availability blocker. The editorial fixes improve usefulness and locale quality; any indexing impact requires later observation.",
+  "releaseVerificationRecovery": {
+    "initialBuild": {
+      "id": 161476809746,
+      "head_sha": "06c3fbed29901ef607d5cbb467d6456956d1b5f1",
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://dash.cloudflare.com/48d9ccaf5ee7914c803b5d0656462848/workers/services/view/image-prompt/production/builds/0451a0b7-8e16-4173-b463-bb4aa67aedb2",
+      "started_at": "2026-12-28T03:35:09Z",
+      "completed_at": "2026-12-28T03:36:02Z"
+    },
+    "initialExpectedCommit": "06c3fbed29901ef607d5cbb467d6456956d1b5f1",
+    "closingReadCommit": "6e7810212f0f9b82271b6d0b3b0b1ff142403fd5",
+    "reason": "The native smoke check read the target commit before its probes and the previous commit on its final read. Independent checks subsequently succeeded on the deployed target. The source of the transient identity mismatch is unconfirmed.",
+    "fix": "Repeat the entire smoke suite after a final identity mismatch. A persistently different commit still fails. Regression tests cover both outcomes."
+  },
+  "searchSubmissionsPerformed": 0
+}
