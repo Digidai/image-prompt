@@ -26,3 +26,19 @@ export async function waitForLiveBuild(origin, expectedCommit, { timeoutMs = 45_
   assert.equal(build.commit, expectedCommit, 'Live deployment did not reach the intended Git commit within the rollout window');
   return build;
 }
+
+// A Worker release can reach some edges before others. If the closing read
+// returns a different build, repeat the probes between two fresh identity reads.
+export async function verifyLiveBuild(origin, expectedCommit, verify, waitOptions) {
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    const initial = await waitForLiveBuild(origin, expectedCommit, waitOptions);
+    const result = await verify(initial);
+    const build = await readLiveBuild(origin);
+    if (build.commit === expectedCommit) return { result, build };
+    if (attempt === maxAttempts) {
+      assert.equal(build.commit, expectedCommit, 'Live deployment changed during verification');
+    }
+    console.log('Live build identity changed during verification. Rechecking the full site.');
+  }
+}

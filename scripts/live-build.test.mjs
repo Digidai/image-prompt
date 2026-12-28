@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { test } from 'node:test';
-import { waitForLiveBuild } from './live-build.mjs';
+import { verifyLiveBuild, waitForLiveBuild } from './live-build.mjs';
 
 async function serveBuild(t, commits) {
   let reads = 0;
@@ -32,4 +32,25 @@ test('rejects a deployment that keeps returning the previous commit', async t =>
     actual: 'previous',
     expected: 'target',
   });
+});
+
+
+test('repeats the full verification if a late edge read returns the previous build', async t => {
+  const site = await serveBuild(t, ['target', 'previous', 'previous', 'target', 'target']);
+  let verifications = 0;
+  const result = await verifyLiveBuild(site.origin, 'target', async build => {
+    assert.equal(build.commit, 'target');
+    return ++verifications;
+  }, {timeoutMs: 2000, pollMs: 5});
+  assert.deepEqual(result, {result: 2, build: {commit: 'target'}});
+  assert.equal(site.reads(), 5);
+});
+
+test('rejects verification when the closing build identity never stabilizes', async t => {
+  const site = await serveBuild(t, ['target', 'previous', 'target', 'previous', 'target', 'previous']);
+  let verifications = 0;
+  await assert.rejects(verifyLiveBuild(site.origin, 'target', async () => ++verifications, {
+    timeoutMs: 2000, pollMs: 5,
+  }), {code: 'ERR_ASSERTION', actual: 'previous', expected: 'target'});
+  assert.equal(verifications, 3);
 });
